@@ -130,27 +130,29 @@
         <div class="page-hero__inner">
           <h1 id="page-hero-title" class="page-hero__title">Devrimler ve Kurumlar Rehberi</h1>
           <p class="page-hero__lead">
-            1920’de Türkiye Büyük Millet Meclisi’nin açılışından 1938’e uzanan süreçte siyasal egemenliği,
-            hukuku, eğitimi, kültürü, toplumsal eşitliği, ekonomiyi ve sağlık-savunma yapılarını dönüştüren
-            kurucu düzenlemelerin birincil kaynaklara dayalı sistematik arşivi.
+            1920’den 1938’e Türkiye Cumhuriyeti’ni kuran siyasal, hukukî, eğitimsel, kültürel,
+            toplumsal ve ekonomik düzenlemelerin birincil kaynaklara dayalı arşivi.
           </p>
 
-          <dl class="archive-ledger" aria-label="Arşiv kapsam özeti">
-            <div class="archive-ledger__item">
-              <dt>Sınıflandırma</dt>
+          <dl class="archive-summary" aria-label="Arşiv kapsam özeti">
+            <div class="archive-summary__item">
               <dd>7 Tema</dd>
+              <dt class="sr-only">Sınıflandırma</dt>
             </div>
-            <div class="archive-ledger__item">
-              <dt>Arşiv Kaydı</dt>
-              <dd>45 Doğrulanmış Madde</dd>
+            <span class="archive-summary__dot" aria-hidden="true">·</span>
+            <div class="archive-summary__item">
+              <dd>45 Madde</dd>
+              <dt class="sr-only">Arşiv Kaydı</dt>
             </div>
-            <div class="archive-ledger__item">
-              <dt>Atıf Bütünü</dt>
-              <dd>182 Birincil Kaynak</dd>
+            <span class="archive-summary__dot" aria-hidden="true">·</span>
+            <div class="archive-summary__item">
+              <dd>182 Kaynak</dd>
+              <dt class="sr-only">Atıf Bütünü</dt>
             </div>
-            <div class="archive-ledger__item">
-              <dt>Tarih Aralığı</dt>
+            <span class="archive-summary__dot" aria-hidden="true">·</span>
+            <div class="archive-summary__item">
               <dd>1920–1938</dd>
+              <dt class="sr-only">Tarih Aralığı</dt>
             </div>
           </dl>
         </div>
@@ -171,7 +173,7 @@
                 id="reform-search-input"
                 class="search-field__input"
                 type="search"
-                placeholder="Ara: Medenî Kanun, 1928, Sümerbank…"
+                placeholder="Devrim, kanun veya yıl ara…"
                 autocomplete="off"
               />
               <button
@@ -187,48 +189,69 @@
               </button>
             </div>
 
-            <div class="view-mode-group" role="group" aria-label="Listeleme düzeni">
-              <button
-                id="view-mode-thematic"
-                type="button"
-                class="view-mode-btn"
-                data-view="thematic"
-                aria-pressed="true"
-              >
-                Tematik Bölümler
-              </button>
-              <button
-                id="view-mode-chronological"
-                type="button"
-                class="view-mode-btn"
-                data-view="chronological"
-                aria-pressed="false"
-              >
-                Kronolojik (1920–1938)
-              </button>
-            </div>
+            <button
+              id="toggle-filters-btn"
+              type="button"
+              class="filter-toggle-btn"
+              aria-expanded="false"
+              aria-controls="advanced-filters-panel"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M7 12h10M10 18h4" />
+              </svg>
+              <span class="filter-toggle-btn__label">Yıl &amp; Sıralama</span>
+              <span class="filter-toggle-btn__label-short" aria-hidden="true">Filtrele</span>
+              <span id="filter-toggle-badge" class="filter-toggle-btn__badge" hidden></span>
+            </button>
           </div>
 
           <div id="theme-filter-bar" class="theme-filter-bar" role="group" aria-label="Tema süzgeci">
-            <button type="button" class="theme-pill" data-theme="all" aria-pressed="true">Tümü (45)</button>
+            <button type="button" class="theme-pill" data-theme="all" aria-pressed="true">Tümü <span class="theme-pill__count">45</span></button>
           </div>
 
-          <div class="year-scrubber-wrap">
-            <div class="year-scrubber-header">
-              <span id="year-scrubber-label" class="year-scrubber-label">Yıl Cetveli (1920–1938)</span>
-              <span class="year-scrubber-hint">Belirli bir yıla ait düzenlemeleri süzmek için yıl seçin</span>
+          <div id="advanced-filters-panel" class="advanced-filters-panel" hidden>
+            <div class="advanced-filters-row">
+              <span class="advanced-filters-label">Sıralama</span>
+              <div class="view-mode-group" role="group" aria-label="Listeleme düzeni">
+                <button
+                  id="view-mode-thematic"
+                  type="button"
+                  class="view-mode-btn"
+                  data-view="thematic"
+                  aria-pressed="true"
+                >
+                  Tematik
+                </button>
+                <button
+                  id="view-mode-chronological"
+                  type="button"
+                  class="view-mode-btn"
+                  data-view="chronological"
+                  aria-pressed="false"
+                >
+                  Kronolojik (1920–1938)
+                </button>
+              </div>
             </div>
-            <div id="year-scrubber" class="year-scrubber" role="group" aria-labelledby="year-scrubber-label"></div>
+
+            <div class="year-scrubber-wrap">
+              <div class="year-scrubber-header">
+                <span id="year-scrubber-label" class="year-scrubber-label">Yıl Seçimi (1920–1938)</span>
+                <span class="year-scrubber-hint">Tek bir yıla odaklanmak için seçin</span>
+              </div>
+              <div id="year-scrubber" class="year-scrubber" role="group" aria-labelledby="year-scrubber-label"></div>
+            </div>
           </div>
 
-          <div id="active-filters-bar" class="active-filters-bar" hidden>
-            <div id="active-filters-chips" class="active-filters-chips"></div>
-            <button id="reset-filters-btn" type="button" class="reset-filters-btn">Süzgeçleri sıfırla</button>
+          <div class="toolbar-meta-row">
+            <p id="results-status" class="results-status" role="status" aria-live="polite">
+              45 madde gösteriliyor
+            </p>
+            <div id="active-filters-bar" class="active-filters-bar" hidden>
+              <div id="active-filters-chips" class="active-filters-chips"></div>
+              <button id="reset-filters-btn" type="button" class="reset-filters-btn">Sıfırla</button>
+            </div>
           </div>
-
-          <p id="results-status" class="results-status" role="status" aria-live="polite">
-            7 temada 45 madde gösteriliyor.
-          </p>
         </div>
       </div>
     </section>

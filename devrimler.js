@@ -94,6 +94,22 @@
     searchIndexById.set(entry.id, normalizeTr(parts.join(' ')));
   }
 
+  // ---------- Short Theme Labels for Clean Pill Bar ----------
+  const THEME_SHORT_LABELS = Object.freeze({
+    'siyasal-duzen': 'Siyasal',
+    'hukuk': 'Hukuk',
+    'egitim-bilim': 'Eğitim',
+    'kultur-toplum': 'Kültür & Toplum',
+    'kadin-haklari': 'Kadın Hakları',
+    'ekonomi-sanayi': 'Ekonomi',
+    'saglik-sosyal-savunma': 'Sağlık & Savunma',
+  });
+
+  function getShortThemeLabel(theme) {
+    if (!theme) return '';
+    return THEME_SHORT_LABELS[theme.id] || theme.title;
+  }
+
   // ---------- DOM References (Locked Contract) ----------
   const scrollProgressEl = document.getElementById('scroll-progress');
   const readingContextCountEl = document.getElementById('reading-context-count');
@@ -108,6 +124,9 @@
 
   const searchInput = document.getElementById('reform-search-input');
   const searchClearBtn = document.getElementById('reform-search-clear');
+  const toggleFiltersBtn = document.getElementById('toggle-filters-btn');
+  const filterToggleBadge = document.getElementById('filter-toggle-badge');
+  const advancedFiltersPanel = document.getElementById('advanced-filters-panel');
   const themeFilterBar = document.getElementById('theme-filter-bar');
   const viewModeThematicBtn = document.getElementById('view-mode-thematic');
   const viewModeChronologicalBtn = document.getElementById('view-mode-chronological');
@@ -153,6 +172,7 @@
     activeEntryId: null,
   };
 
+  const expandedIds = new Set();
   let currentFilteredEntries = DATA.entries.slice();
   let lightboxEntries = DATA.entries.slice();
   let currentLightboxPos = 0;
@@ -219,6 +239,13 @@
   }
 
   // ---------- Theme Filter Bar & View Mode Sync ----------
+  function createThemeButtonContent(btn, label, count) {
+    btn.replaceChildren(
+      document.createTextNode(label),
+      el('span', 'theme-pill__count', String(count))
+    );
+  }
+
   function ensureThemeFilterButtons(container, activeThemeId, chipClass) {
     if (!container) return;
     const existing = new Set(
@@ -228,22 +255,42 @@
     );
 
     if (!existing.has('all')) {
-      const allBtn = el('button', chipClass, `Tümü (${DATA.meta.total_entries})`);
+      const allBtn = el('button', chipClass);
       allBtn.type = 'button';
       allBtn.dataset.theme = 'all';
       allBtn.setAttribute('aria-pressed', 'true');
+      createThemeButtonContent(allBtn, 'Tümü', DATA.meta.total_entries);
       container.appendChild(allBtn);
     }
 
     for (const theme of DATA.themes) {
       if (existing.has(theme.id)) continue;
-      const btn = el('button', chipClass, `${theme.title} (${theme.count})`);
+      const btn = el('button', chipClass);
       btn.type = 'button';
       btn.dataset.theme = theme.id;
+      btn.title = theme.title;
       btn.setAttribute('aria-pressed', 'false');
+      createThemeButtonContent(btn, getShortThemeLabel(theme), theme.count);
       container.appendChild(btn);
     }
     syncThemeFilterButtons(container, activeThemeId);
+  }
+
+  function syncAdvancedFilterBadge() {
+    if (!toggleFiltersBtn || !filterToggleBadge) return;
+    const parts = [];
+    if (state.year !== null) parts.push(String(state.year));
+    if (state.viewMode === 'chronological') parts.push('Kronolojik');
+
+    if (parts.length > 0) {
+      filterToggleBadge.textContent = parts.join(' · ');
+      filterToggleBadge.hidden = false;
+      toggleFiltersBtn.classList.add('has-active');
+    } else {
+      filterToggleBadge.textContent = '';
+      filterToggleBadge.hidden = true;
+      toggleFiltersBtn.classList.remove('has-active');
+    }
   }
 
   function syncThemeFilterButtons(container, activeThemeId) {
@@ -394,35 +441,104 @@
   function updateResultsStatus(count) {
     if (!resultsStatusEl) return;
     const total = DATA.meta.total_entries;
-    const modeText = state.viewMode === 'thematic' ? 'tematik düzen' : 'kronolojik düzen';
+    const modeText = state.viewMode === 'thematic' ? 'Tematik' : 'Kronolojik';
     if (count === 0) {
-      resultsStatusEl.textContent = 'Seçili ölçütlerle eşleşen devrim maddesi bulunamadı.';
+      resultsStatusEl.textContent = 'Eşleşen madde bulunamadı';
     } else if (count === total && !hasActiveFilters()) {
-      resultsStatusEl.textContent = `${total} devrim ve kurum maddesi gösteriliyor (${modeText}).`;
+      resultsStatusEl.textContent = `${total} madde · ${modeText}`;
     } else {
-      resultsStatusEl.textContent = `${total} maddeden ${count} madde gösteriliyor (${modeText}).`;
+      resultsStatusEl.textContent = `${count} / ${total} madde · ${modeText}`;
     }
   }
 
-  // ---------- Reform Dossier Card Builder (0 innerHTML) ----------
+  // ---------- Reform Dossier Card Builder (Summary + Expandable Detail, 0 innerHTML) ----------
+  function setCardExpanded(article, isExpanded) {
+    if (!article) return;
+    const entryId = article.id;
+    const panel = article.querySelector('.dossier-expandable');
+    const toggleBtn = article.querySelector('.dossier-toggle-btn');
+    const toggleLabel = article.querySelector('.dossier-toggle-btn__label');
+
+    if (isExpanded) {
+      expandedIds.add(entryId);
+    } else {
+      expandedIds.delete(entryId);
+    }
+
+    article.classList.toggle('is-expanded', isExpanded);
+    if (panel) panel.hidden = !isExpanded;
+    if (toggleBtn) toggleBtn.setAttribute('aria-expanded', String(isExpanded));
+    if (toggleLabel) toggleLabel.textContent = isExpanded ? 'Özeti Kapat' : 'Detayı İncele';
+  }
+
   function buildDossierArticle(entry) {
-    const article = el('article', 'reform-dossier');
+    const isExpanded = expandedIds.has(entry.id);
+    const article = el('article', isExpanded ? 'reform-dossier is-expanded' : 'reform-dossier');
     article.id = entry.id;
     article.dataset.entryIndex = String(entry.index);
 
-    // 1. Dossier Head
-    const head = el('header', 'dossier-head');
-    const metaLine = el('div', 'dossier-meta-line');
+    const sources = Array.isArray(entry.primary_sources) ? entry.primary_sources : [];
     const paddedNum = String(entry.index).padStart(2, '0');
+    const themeObj = themesById.get(entry.theme_id);
+    const shortTheme = themeObj ? getShortThemeLabel(themeObj) : entry.theme_title;
+
+    // 1. Compact Scannable Summary (Always visible)
+    const summary = el('div', 'dossier-summary');
+
+    const thumbWrap = el('div', 'dossier-summary__thumb');
+    const thumbImg = el('img', 'dossier-summary__img');
+    thumbImg.src = entry.media.src;
+    thumbImg.alt = entry.media.alt_tr;
+    thumbImg.width = entry.media.width;
+    thumbImg.height = entry.media.height;
+    thumbImg.setAttribute('decoding', 'async');
+    if (entry.index === 1) {
+      thumbImg.setAttribute('fetchpriority', 'high');
+    } else {
+      thumbImg.loading = 'lazy';
+    }
+    thumbWrap.appendChild(thumbImg);
+
+    const summaryContent = el('div', 'dossier-summary__content');
+
+    const metaLine = el('div', 'dossier-meta-line');
     metaLine.append(
-      el('span', 'dossier-num', `${paddedNum} / ${DATA.meta.total_entries}`),
-      el('span', 'dossier-theme', entry.theme_title)
+      el('span', 'dossier-num', paddedNum),
+      el('span', 'dossier-theme', shortTheme)
     );
     const timeEl = el('time', 'dossier-date', entry.date_display);
     timeEl.setAttribute('datetime', String(entry.year));
     metaLine.appendChild(timeEl);
 
     const titleEl = el('h3', 'dossier-title', entry.title);
+    const excerptEl = el('p', 'dossier-excerpt', entry.action);
+
+    const summaryFooter = el('div', 'dossier-summary__footer');
+    const toggleBtn = el('button', 'dossier-toggle-btn');
+    toggleBtn.type = 'button';
+    toggleBtn.dataset.toggleDossier = entry.id;
+    toggleBtn.setAttribute('aria-expanded', String(isExpanded));
+    toggleBtn.setAttribute('aria-controls', `dossier-panel-${entry.id}`);
+    toggleBtn.append(
+      el('span', 'dossier-toggle-btn__label', isExpanded ? 'Özeti Kapat' : 'Detayı İncele'),
+      createSvg(
+        '0 0 24 24',
+        [{ tag: 'path', 'stroke-linecap': 'round', 'stroke-linejoin': 'round', d: 'M6 9l6 6 6-6' }],
+        'dossier-toggle-btn__icon'
+      )
+    );
+
+    const sourceHint = el('span', 'dossier-summary__sources', `${sources.length} birincil kaynak`);
+    summaryFooter.append(toggleBtn, sourceHint);
+
+    summaryContent.append(metaLine, titleEl, excerptEl, summaryFooter);
+    summary.append(thumbWrap, summaryContent);
+    article.appendChild(summary);
+
+    // 2. Expandable Full Dossier Panel
+    const expandable = el('div', 'dossier-expandable');
+    expandable.id = `dossier-panel-${entry.id}`;
+    expandable.hidden = !isExpanded;
 
     const ledger = el('dl', 'dossier-ledger');
     const lawItem = el('div', 'dossier-ledger__item');
@@ -430,11 +546,9 @@
     const effItem = el('div', 'dossier-ledger__item');
     effItem.append(el('dt', null, 'Kabul ve Yürürlük'), el('dd', null, entry.effective_date));
     ledger.append(lawItem, effItem);
+    expandable.appendChild(ledger);
 
-    head.append(titleEl, metaLine, ledger);
-    article.appendChild(head);
-
-    // 2. Dossier Body (Media + 3-stage Narrative)
+    // Media + 3-stage Narrative
     const body = el('div', 'dossier-body');
 
     const orientation = entry.media && entry.media.orientation ? entry.media.orientation : 'landscape';
@@ -447,11 +561,7 @@
     img.width = entry.media.width;
     img.height = entry.media.height;
     img.setAttribute('decoding', 'async');
-    if (entry.index === 1) {
-      img.setAttribute('fetchpriority', 'high');
-    } else {
-      img.loading = 'lazy';
-    }
+    img.loading = 'lazy';
     img.dataset.lightboxEntry = entry.id;
 
     const zoomBtn = el('button', 'media-zoom-btn');
@@ -488,7 +598,7 @@
     }
 
     body.append(figure, narrative);
-    article.appendChild(body);
+    expandable.appendChild(body);
 
     // 3. Crosslinks (Institutions, Key Figures, Atlas Links)
     const crosslinks = el('div', 'dossier-crosslinks');
@@ -543,12 +653,11 @@
       crosslinks.appendChild(atlasGroup);
     }
 
-    article.appendChild(crosslinks);
+    expandable.appendChild(crosslinks);
 
     // 4. Collapsible Details Row (Sources + Editorial Verification)
     const detailsRow = el('div', 'dossier-details-row');
 
-    const sources = Array.isArray(entry.primary_sources) ? entry.primary_sources : [];
     const sourcesDetails = el('details', 'dossier-details');
     const sourcesSummary = el('summary', 'dossier-details__summary');
     sourcesSummary.append(
@@ -620,7 +729,8 @@
     verifDetails.append(verifSummary, verifBox);
 
     detailsRow.append(sourcesDetails, verifDetails);
-    article.appendChild(detailsRow);
+    expandable.appendChild(detailsRow);
+    article.appendChild(expandable);
 
     return article;
   }
@@ -709,6 +819,7 @@
     syncThemeFilterButtons(themeFilterBar, state.theme);
     syncViewModeButtons();
     syncYearScrubberSelection();
+    syncAdvancedFilterBadge();
     renderActiveFilters();
     updateResultsStatus(currentFilteredEntries.length);
     renderFeed(currentFilteredEntries);
@@ -749,6 +860,15 @@
       }
       syncSearchClearVisibility();
       updateAll();
+    });
+  }
+
+  if (toggleFiltersBtn && advancedFiltersPanel) {
+    toggleFiltersBtn.addEventListener('click', () => {
+      const nextOpen = advancedFiltersPanel.hidden;
+      advancedFiltersPanel.hidden = !nextOpen;
+      toggleFiltersBtn.setAttribute('aria-expanded', String(nextOpen));
+      toggleFiltersBtn.classList.toggle('is-open', nextOpen);
     });
   }
 
@@ -795,6 +915,15 @@
 
   if (reformsFeedEl) {
     reformsFeedEl.addEventListener('click', (e) => {
+      const toggleBtn = e.target.closest('button[data-toggle-dossier]');
+      if (toggleBtn) {
+        const article = toggleBtn.closest('.reform-dossier');
+        if (article) {
+          setCardExpanded(article, !article.classList.contains('is-expanded'));
+        }
+        return;
+      }
+
       const instBtn = e.target.closest('button[data-filter-institution]');
       if (instBtn) {
         const inst = instBtn.dataset.filterInstitution;
@@ -810,6 +939,15 @@
           ? lbTrigger
           : lbTrigger.closest('.dossier-media__frame')?.querySelector('.media-zoom-btn') || lbTrigger;
         openLightboxByKey(val, zoomSibling);
+        return;
+      }
+
+      const summaryArea = e.target.closest('.dossier-summary');
+      if (summaryArea && !e.target.closest('button, a')) {
+        const article = summaryArea.closest('.reform-dossier');
+        if (article) {
+          setCardExpanded(article, !article.classList.contains('is-expanded'));
+        }
       }
     });
   }
@@ -819,6 +957,7 @@
     const targetEl = document.getElementById(entryId);
     if (!targetEl) return;
 
+    setCardExpanded(targetEl, true);
     state.activeEntryId = entryId;
     if (targetHighlightTimer) {
       clearTimeout(targetHighlightTimer);
