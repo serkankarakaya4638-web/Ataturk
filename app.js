@@ -107,12 +107,12 @@ const STOPS = [
     "stageIndex": 0,
     "roleType": "bizzat-sahada",
     "coords": [
-      22.9531,
-      40.642
+      22.9543,
+      40.6357
     ],
     "zoom": 14.0,
-    "pitch": 48,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/001-selanik-dogumu-ve-aile-ortami.webp",
     "alt": "Mustafa’nın 1881 yılında doğduğu Selanik’teki üç katlı cumbalı tarihî evin dış cephe görünümü"
   },
@@ -130,8 +130,8 @@ const STOPS = [
       40.7512
     ],
     "zoom": 10.5,
-    "pitch": 40,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/002-ilkogrenim-baba-kaybi-ve-rapla-ciftligi.webp",
     "alt": "Selanik’te ilköğrenim gördüğü okulun kurucusu öğretmen Şemsi Efendi ile öğrencisinin siyah-beyaz arşiv fotoğrafı"
   },
@@ -149,8 +149,8 @@ const STOPS = [
       40.6392
     ],
     "zoom": 13.5,
-    "pitch": 48,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/003-selanik-askeri-rustiyesi-ve-kemal-adi.webp",
     "alt": "Selanik Askerî Rüştiyesi dördüncü sınıf öğrencilerinin Osmanlıca not cetvelinde Mustafa Kemal ve arkadaşlarının puanları"
   },
@@ -168,8 +168,8 @@ const STOPS = [
       41.0237
     ],
     "zoom": 14.0,
-    "pitch": 48,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/004-manastir-askeri-idadisi.webp",
     "alt": "1890’lı yıllara ait siyah-beyaz arşiv fotoğrafında Manastır Askerî İdadisinin ön cephesi, pencereleri ve bahçe duvarı"
   },
@@ -187,8 +187,8 @@ const STOPS = [
       41.0489
     ],
     "zoom": 14.0,
-    "pitch": 48,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/005-harp-okulu-yillari.webp",
     "alt": "Mekteb-i Harbiye öğrencisi Mustafa Kemal’in önde soldan ikinci oturduğu yedi Harbiyeli arkadaşlı 1901 tarihli sepya grup fotoğrafı"
   },
@@ -206,8 +206,8 @@ const STOPS = [
       41.0493
     ],
     "zoom": 14.0,
-    "pitch": 48,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/006-harp-akademisi-ve-kurmay-yuzbasilik.webp",
     "alt": "Kurmay Yüzbaşı Mustafa Kemal’in 1905’te İstanbul’da çekilen fesli, siyah pelerinli ve bastonlu portresi"
   },
@@ -216,7 +216,7 @@ const STOPS = [
     "id": "samda-5-ordu-staji-ve-saha-gorevleri",
     "title": "Şam’da 5. Ordu Stajı ve Saha Görevleri",
     "year": "1905–1906",
-    "region": "Şam / Havran",
+    "region": "Şam / Suriye",
     "stage": "II. Şam, Selanik ve Meşrutiyet",
     "stageIndex": 1,
     "roleType": "bizzat-sahada",
@@ -225,8 +225,8 @@ const STOPS = [
       33.5117
     ],
     "zoom": 10.5,
-    "pitch": 40,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/007-samda-5-ordu-staji-ve-saha-gorevleri.webp",
     "alt": "Kurmay Yüzbaşı Mustafa Kemal’in 15 Temmuz 1906’da Beyrut’ta 5. Ordu subaylarıyla çekilen siyah-beyaz fotoğrafı"
   },
@@ -235,7 +235,7 @@ const STOPS = [
     "id": "vatan-ve-hurriyet-cemiyetinin-kurulusu",
     "title": "Vatan ve Hürriyet Cemiyeti’nin Kuruluşu",
     "year": "1906–1907",
-    "region": "Şam / Selanik",
+    "region": "Şam / Suriye",
     "stage": "II. Şam, Selanik ve Meşrutiyet",
     "stageIndex": 1,
     "roleType": "kurucu-onculuk",
@@ -243,9 +243,9 @@ const STOPS = [
       36.3025,
       33.5106
     ],
-    "zoom": 6.5,
-    "pitch": 40,
-    "bearing": 12,
+    "zoom": 11.0,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/008-vatan-ve-hurriyet-cemiyetinin-kurulusu.webp",
     "alt": "Kurmay Yüzbaşı Mustafa Kemal’in Haziran 1907’de Şam’da subay arkadaşlarıyla birlikte çekilen siyah-beyaz fotoğrafı"
   },
@@ -263,8 +263,8 @@ const STOPS = [
       40.6231
     ],
     "zoom": 12.5,
-    "pitch": 46,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/009-selanik-3-ordu-ve-ii-mesrutiyet.webp",
     "alt": "II. Meşrutiyet döneminin Selanik İnkılap Bulvarı’nda tramvay, at arabası ve yayaları gösteren siyah-beyaz arşiv fotoğrafı"
   },
@@ -273,7 +273,7 @@ const STOPS = [
     "id": "1908-trablusgarp-ve-bingazi-gorevi",
     "title": "1908 Trablusgarp ve Bingazi Görevi",
     "year": "Eylül–Aralık 1908",
-    "region": "Trablusgarp / Bingazi",
+    "region": "Trablusgarp / Libya",
     "stage": "II. Şam, Selanik ve Meşrutiyet",
     "stageIndex": 1,
     "roleType": "bizzat-sahada",
@@ -281,9 +281,9 @@ const STOPS = [
       13.1803,
       32.8967
     ],
-    "zoom": 6.5,
-    "pitch": 40,
-    "bearing": 12,
+    "zoom": 7.8,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/010-1908-trablusgarp-ve-bingazi-gorevi.webp",
     "alt": "Trablusgarp’ta 1908’de Mustafa Kemal’i Sancak Kumandanı İbrahim Paşa’nın yanında otururken gösteren siyah-beyaz arşiv fotoğrafı"
   },
@@ -301,8 +301,8 @@ const STOPS = [
       40.9795
     ],
     "zoom": 11.5,
-    "pitch": 40,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/011-31-mart-olayi-ve-hareket-ordusu.webp",
     "alt": "Selanik’te 1909 Nisan’ında Hareket Ordusu Komutanı Hüseyin Hüsnü Paşa ile Kolağası Mustafa Kemal’in yan yana portresi"
   },
@@ -320,8 +320,8 @@ const STOPS = [
       40.6327
     ],
     "zoom": 13.0,
-    "pitch": 46,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/012-1909-ittihat-ve-terakki-selanik-kongresi.webp",
     "alt": "Kolağası Mustafa Kemal’in 1909’da Selanik’teki askerî tatbikat sırasında subaylarla çekilen siyah-beyaz fotoğrafı"
   },
@@ -339,17 +339,17 @@ const STOPS = [
       42.4356
     ],
     "zoom": 9.0,
-    "pitch": 40,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/013-arnavutluk-harekati.webp",
     "alt": "Kolağası Mustafa Kemal’in Haziran 1910’da Makedonya’daki görev sırasında subay arkadaşlarıyla çekilen siyah-beyaz fotoğrafı"
   },
   {
     "index": 14,
     "id": "picardie-manevralari",
-    "title": "Picardie Manevraları",
+    "title": "Pikardi (Picardie) Manevraları",
     "year": "12–18 Eylül 1910",
-    "region": "Picardie / Fransa",
+    "region": "Pikardi / Fransa",
     "stage": "II. Şam, Selanik ve Meşrutiyet",
     "stageIndex": 1,
     "roleType": "bizzat-sahada",
@@ -357,9 +357,9 @@ const STOPS = [
       2.3,
       49.8941
     ],
-    "zoom": 8.5,
-    "pitch": 40,
-    "bearing": 12,
+    "zoom": 8.8,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/014-picardie-manevralari.webp",
     "alt": "Kolağası Mustafa Kemal’in Eylül 1910’da Fransa’daki Picardie Manevraları’nda Ali Fethi ve Fransız subaylarla fotoğrafı"
   },
@@ -368,7 +368,7 @@ const STOPS = [
     "id": "trablusgarpa-gecis-ve-tobruk-muharebesi",
     "title": "Trablusgarp’a Geçiş ve Tobruk Muharebesi",
     "year": "Ekim–Aralık 1911",
-    "region": "Tobruk",
+    "region": "Tobruk / Libya",
     "stage": "III. Trablusgarp, Balkanlar ve Sofya",
     "stageIndex": 2,
     "roleType": "bizzat-sahada",
@@ -376,9 +376,9 @@ const STOPS = [
       23.9764,
       32.0836
     ],
-    "zoom": 8.5,
-    "pitch": 40,
-    "bearing": -15,
+    "zoom": 9.0,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/015-trablusgarpa-gecis-ve-tobruk-muharebesi.webp",
     "alt": "Kurmay Binbaşı Mustafa Kemal’in Aralık 1911’de Trablusgarp cephe hattında Enver Bey ve silah arkadaşlarıyla fotoğrafı"
   },
@@ -387,7 +387,7 @@ const STOPS = [
     "id": "derne-komutanligi-ve-goz-yaralanmasi",
     "title": "Derne Komutanlığı ve Göz Yaralanması",
     "year": "Ocak–Ekim 1912",
-    "region": "Derne",
+    "region": "Derne / Libya",
     "stage": "III. Trablusgarp, Balkanlar ve Sofya",
     "stageIndex": 2,
     "roleType": "bizzat-sahada",
@@ -395,9 +395,9 @@ const STOPS = [
       22.6333,
       32.7667
     ],
-    "zoom": 9.0,
-    "pitch": 40,
-    "bearing": 12,
+    "zoom": 9.5,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/016-derne-komutanligi-ve-goz-yaralanmasi.webp",
     "alt": "Mustafa Kemal, Derne cephesinde Bedevi mücahitlerin önünde kalpaklı ve üniformalı hâlde emirlerini yazdırırken görülüyor."
   },
@@ -415,8 +415,8 @@ const STOPS = [
       41.0424
     ],
     "zoom": 12.5,
-    "pitch": 46,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/017-selanikin-kaybi-ve-istanbula-donus.webp",
     "alt": "Balkan Savaşı sırasında İstanbul sokaklarında cepheye uğurlanan Osmanlı askerleri ve kalabalık halk arşiv karesinde görülüyor."
   },
@@ -434,8 +434,8 @@ const STOPS = [
       40.515
     ],
     "zoom": 10.8,
-    "pitch": 40,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/018-bolayir-gorevi-ve-gelibolu-savunmasi.webp",
     "alt": "Şubat 1913 Bolayır Muharebesi sırasında siperdeki askerler ve top dumanı siyah-beyaz arşiv karesinde görülüyor."
   },
@@ -453,8 +453,8 @@ const STOPS = [
       41.6772
     ],
     "zoom": 11.5,
-    "pitch": 40,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/019-edirnenin-geri-alinisi-ve-dimetoka.webp",
     "alt": "1913 tarihli siyah-beyaz arşiv karesinde İstanbul yolundan Edirne şehri ve Selimiye Camii silueti görülüyor."
   },
@@ -463,7 +463,7 @@ const STOPS = [
     "id": "sofya-askeri-ataseligi",
     "title": "Sofya Askerî Ataşeliği",
     "year": "1913–1915",
-    "region": "Sofya",
+    "region": "Sofya / Bulgaristan",
     "stage": "III. Trablusgarp, Balkanlar ve Sofya",
     "stageIndex": 2,
     "roleType": "bizzat-sahada",
@@ -472,8 +472,8 @@ const STOPS = [
       42.6976
     ],
     "zoom": 11.5,
-    "pitch": 40,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/020-sofya-askeri-ataseligi.webp",
     "alt": "Sofya Askerî Ataşesi Mustafa Kemal, katıldığı baloda geleneksel yeniçeri kıyafetiyle tam boy poz verirken görülüyor."
   },
@@ -482,7 +482,7 @@ const STOPS = [
     "id": "19-tumen-maydos-ve-18-mart-baglami",
     "title": "19. Tümen, Maydos ve 18 Mart Bağlamı",
     "year": "Ocak–Nisan 1915",
-    "region": "Eceabat / Maydos",
+    "region": "Eceabat (Maydos) / Çanakkale",
     "stage": "IV. Birinci Dünya Savaşı",
     "stageIndex": 3,
     "roleType": "bizzat-sahada",
@@ -491,8 +491,8 @@ const STOPS = [
       40.1844
     ],
     "zoom": 11.5,
-    "pitch": 40,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/021-19-tumen-maydos-ve-18-mart-baglami.webp",
     "alt": "1915’te Çanakkale Boğazı savunma mevziindeki ağır kıyı topu ve başındaki Osmanlı askerleri siyah-beyaz arşiv karesinde görülüyor."
   },
@@ -510,8 +510,8 @@ const STOPS = [
       40.2357
     ],
     "zoom": 13.5,
-    "pitch": 48,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/022-25-nisan-ariburnu-savunmasi-ve-57-alay.webp",
     "alt": "Çanakkale siperlerinde üniformalı Mustafa Kemal ile gözetleme yapan Osmanlı askerleri siyah-beyaz fotoğrafta görülüyor."
   },
@@ -529,8 +529,8 @@ const STOPS = [
       40.2519
     ],
     "zoom": 13.5,
-    "pitch": 48,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/023-anafartalar-ve-conkbayiri-zaferi.webp",
     "alt": "Mustafa Kemal Bey, 1915 Çanakkale Cephesi’nde kalpağı ve askerî üniformasıyla tepe sırtında ayakta dururken görülüyor"
   },
@@ -548,8 +548,8 @@ const STOPS = [
       40.3313
     ],
     "zoom": 12.0,
-    "pitch": 46,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/024-kirectepe-ii-anafartalar-ve-cepheden-ayrilis.webp",
     "alt": "Mustafa Kemal Bey, 1915’te Gelibolu sırtlarında İstanbul’dan gelen yazar ve aydın heyetine cephe hattını anlatırken görülüyor."
   },
@@ -558,7 +558,7 @@ const STOPS = [
     "id": "16-kolordu-diyarbakir-ve-pasalik-terfisi",
     "title": "16. Kolordu, Diyarbakır ve Paşalık Terfisi",
     "year": "Ocak–Nisan 1916",
-    "region": "Edirne / Silvan",
+    "region": "Silvan / Diyarbakır",
     "stage": "IV. Birinci Dünya Savaşı",
     "stageIndex": 3,
     "roleType": "bizzat-sahada",
@@ -566,9 +566,9 @@ const STOPS = [
       41.0081,
       38.137
     ],
-    "zoom": 9.0,
-    "pitch": 40,
-    "bearing": -15,
+    "zoom": 9.8,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/025-16-kolordu-diyarbakir-ve-pasalik-terfisi.webp",
     "alt": "16. Kolordu Komutanı Mustafa Kemal, Şubat 1916’da Edirne’de eğitimci ve öğrencilerle çekilen siyah-beyaz fotoğrafta görülüyor"
   },
@@ -586,8 +586,8 @@ const STOPS = [
       38.4012
     ],
     "zoom": 8.5,
-    "pitch": 40,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/026-mus-ve-bitlisin-kurtarilmasi.webp",
     "alt": "16. Kolordu Komutanı Mustafa Kemal Paşa, Kasım 1916’da Bitlis kırsalında at üzerinde süvari birliğiyle ilerlerken görülüyor."
   },
@@ -605,8 +605,8 @@ const STOPS = [
       37.9144
     ],
     "zoom": 10.5,
-    "pitch": 40,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/027-2-ordu-komutanligi.webp",
     "alt": "2. Ordu Komutanı Mustafa Kemal Paşa’nın 1917’de Diyarbakır’da subaylarla Avusturya-Macaristan otomobil kolunu yürüyerek denetlemesi"
   },
@@ -615,7 +615,7 @@ const STOPS = [
     "id": "7-ordu-ve-20-eylul-1917-raporu",
     "title": "7. Ordu ve 20 Eylül 1917 Raporu",
     "year": "Temmuz–Ekim 1917",
-    "region": "Halep",
+    "region": "Halep / Suriye",
     "stage": "IV. Birinci Dünya Savaşı",
     "stageIndex": 3,
     "roleType": "bizzat-sahada",
@@ -624,8 +624,8 @@ const STOPS = [
       36.2021
     ],
     "zoom": 10.5,
-    "pitch": 40,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/028-7-ordu-ve-20-eylul-1917-raporu.webp",
     "alt": "7. Ordu Komutanı Mustafa Kemal Paşa, 1917’de Halep’te çekilen kalpaklı ve nişanlı resmî portresinde görülüyor."
   },
@@ -634,7 +634,7 @@ const STOPS = [
     "id": "veliaht-vahdettin-ile-almanya-seyahati",
     "title": "Veliaht Vahdettin ile Almanya Seyahati",
     "year": "1917–1918",
-    "region": "Almanya",
+    "region": "Berlin / Almanya",
     "stage": "IV. Birinci Dünya Savaşı",
     "stageIndex": 3,
     "roleType": "bizzat-sahada",
@@ -642,9 +642,9 @@ const STOPS = [
       13.405,
       52.52
     ],
-    "zoom": 6.5,
-    "pitch": 40,
-    "bearing": -15,
+    "zoom": 7.8,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/029-veliaht-vahdettin-ile-almanya-seyahati.webp",
     "alt": "Bad Kreuznach’taki Alman Genel Karargâhı girişinde Hindenburg ve Ludendorff’u gösteren 1917 tarihli siyah-beyaz fotoğraf"
   },
@@ -653,7 +653,7 @@ const STOPS = [
     "id": "karlsbad-tedavi-gunleri-ve-gunlukleri",
     "title": "Karlsbad Tedavi Günleri ve Günlükleri",
     "year": "Haziran–Temmuz 1918",
-    "region": "Karlsbad",
+    "region": "Karlsbad / Çekya",
     "stage": "IV. Birinci Dünya Savaşı",
     "stageIndex": 3,
     "roleType": "bizzat-sahada",
@@ -662,8 +662,8 @@ const STOPS = [
       50.2327
     ],
     "zoom": 10.5,
-    "pitch": 40,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/030-karlsbad-tedavi-gunleri-ve-gunlukleri.webp",
     "alt": "Karlsbad’daki tarihî Kurhaus kaplıca binasını, ağaçlı caddeyi ve arka yamaçtaki yapıları gösteren monokrom arşiv fotoğrafı"
   },
@@ -672,7 +672,7 @@ const STOPS = [
     "id": "yedinci-ordu-katma-muharebesi",
     "title": "7. Ordu’ya Dönüş ve Katma Muharebesi",
     "year": "Ağustos–Ekim 1918",
-    "region": "Halep / Katma",
+    "region": "Katma / Halep",
     "stage": "IV. Birinci Dünya Savaşı",
     "stageIndex": 3,
     "roleType": "bizzat-sahada",
@@ -680,9 +680,9 @@ const STOPS = [
       36.9611,
       36.592
     ],
-    "zoom": 9.0,
-    "pitch": 40,
-    "bearing": -15,
+    "zoom": 9.5,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/031-yedinci-ordu-katma-muharebesi.webp",
     "alt": "Mustafa Kemal Paşa, 1918 yılında Suriye cephesi döneminde üç yaveriyle birlikte hasır koltukta otururken görülüyor."
   },
@@ -700,8 +700,8 @@ const STOPS = [
       36.9884
     ],
     "zoom": 11.5,
-    "pitch": 40,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/032-yildirim-ordulari-grubu-ve-mondrosa-itiraz.webp",
     "alt": "Mustafa Kemal Paşa, 31 Ekim 1918’de Adana’da Yıldırım Orduları Grubu komutasını Liman von Sanders’tan devralırken."
   },
@@ -719,8 +719,8 @@ const STOPS = [
       41.0564
     ],
     "zoom": 13.5,
-    "pitch": 48,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/033-istanbula-donus-ve-sisli-toplantilari.webp",
     "alt": "Boğaziçi açıklarında Anadolu Kavağı önünde ilerleyen İtilaf Donanması’na ait zırhlı savaş gemisi, Kasım 1918"
   },
@@ -738,8 +738,8 @@ const STOPS = [
       41.021
     ],
     "zoom": 12.0,
-    "pitch": 46,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/034-dokuzuncu-ordu-mufettisligi-bandirma-vapuru.webp",
     "alt": "Mustafa Kemal Paşa, 1919’da Dokuzuncu Ordu Müfettişi üniforması ve kalpağıyla siyah-beyaz arşiv portresinde görülüyor."
   },
@@ -757,8 +757,8 @@ const STOPS = [
       41.2902
     ],
     "zoom": 13.0,
-    "pitch": 46,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/035-samsuna-cikis-ve-samsun-raporu.webp",
     "alt": "Mustafa Kemal Paşa’nın Mayıs 1919’da karargâh olarak kullandığı Samsun Mıntıka Palas binasının tarihî siyah-beyaz görünümü."
   },
@@ -776,8 +776,8 @@ const STOPS = [
       40.9706
     ],
     "zoom": 12.5,
-    "pitch": 46,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/036-havza-genelgesi-ve-ilk-mitingler.webp",
     "alt": "Mayıs 1919’da işgallere karşı düzenlenen mitingde ellerinde pankartlar ve bayraklarla toplanan kalabalık görülüyor."
   },
@@ -795,8 +795,8 @@ const STOPS = [
       40.6545
     ],
     "zoom": 13.5,
-    "pitch": 48,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/037-amasya-genelgesi.webp",
     "alt": "22 Haziran 1919 tarihli Amasya Genelgesi’nin ATASE Arşivi damgalı özgün Osmanlıca el yazması sayfası."
   },
@@ -814,8 +814,8 @@ const STOPS = [
       39.906
     ],
     "zoom": 13.5,
-    "pitch": 48,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/038-erzuruma-gelis-askerlikten-istifa.webp",
     "alt": "Mustafa Kemal Paşa, 5 Temmuz 1919’da Erzurum’da Refik Saydam ve yakın çalışma arkadaşlarıyla birlikte görülüyor."
   },
@@ -833,8 +833,8 @@ const STOPS = [
       39.9149
     ],
     "zoom": 13.5,
-    "pitch": 48,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/039-erzurum-kongresi.webp",
     "alt": "Erzurum Kongresi’ne ev sahipliği yapan tarihî taş okul binasının bayraklı ön cephesi ve bahçesi"
   },
@@ -852,8 +852,8 @@ const STOPS = [
       39.7497
     ],
     "zoom": 13.5,
-    "pitch": 48,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/040-sivas-kongresi.webp",
     "alt": "Mustafa Kemal Paşa ve Sivas Kongresi delegeleri, Eylül 1919’da Sivas’ta bahçe içinde siyah-beyaz toplu karede görülüyor."
   },
@@ -871,8 +871,8 @@ const STOPS = [
       40.6533
     ],
     "zoom": 12.5,
-    "pitch": 46,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/041-amasya-gorusmeleri-protokolleri.webp",
     "alt": "Mustafa Kemal Paşa, Ekim 1919’da Amasya’da 5. Kafkas Tümeni Kumandanı Cemil Cahit Bey ile otururken görülüyor."
   },
@@ -890,8 +890,8 @@ const STOPS = [
       38.9427
     ],
     "zoom": 9.0,
-    "pitch": 40,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/042-kayseri-hacibektas-ve-kirsehir-bulusmalari.webp",
     "alt": "Mustafa Kemal Paşa, Rauf Orbay ve Heyet-i Temsiliye üyeleri Kayseri’deki karşılamada halkla bir arada, 20 Aralık 1919"
   },
@@ -909,8 +909,8 @@ const STOPS = [
       39.8798
     ],
     "zoom": 12.5,
-    "pitch": 46,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/043-temsil-heyetinin-ankaraya-gelisi.webp",
     "alt": "Mustafa Kemal Paşa ve Ali Fuat Paşa 27 Aralık 1919 günü Ankara’da askerî birlikleri selamlarken"
   },
@@ -928,8 +928,8 @@ const STOPS = [
       41.03
     ],
     "zoom": 13.0,
-    "pitch": 46,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/044-son-mebusan-meclisi-ve-misak-i-milli.webp",
     "alt": "1920’de Misak-ı Millî’nin kabul edildiği Fındıklı Meclis-i Mebusan binasının İstanbul Boğazı’ndan siyah-beyaz görünümü."
   },
@@ -947,8 +947,8 @@ const STOPS = [
       39.9691
     ],
     "zoom": 13.0,
-    "pitch": 46,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/045-istanbulun-isgali-ve-meclis-cagrisi.webp",
     "alt": "İstanbul’un işgali sırasında Beyazıt Meydanı’nda nöbet tutan Fransız askeri ve zırhlı tank, Mart 1920"
   },
@@ -966,8 +966,8 @@ const STOPS = [
       39.9419
     ],
     "zoom": 14.0,
-    "pitch": 48,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/046-tbmm-acilisi.webp",
     "alt": "Ankara’daki Birinci Türkiye Büyük Millet Meclisi binası önünde 23 Nisan 1920 açılış töreninde toplanan halk"
   },
@@ -985,8 +985,8 @@ const STOPS = [
       40.7894
     ],
     "zoom": 8.5,
-    "pitch": 40,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/047-dogu-cephesi-gumru-antlasmasi.webp",
     "alt": "Sarıkamış’ta tarihî kışla önünde kalpaklı Kâzım Karabekir Paşa ve Doğu Cephesi subaylarını gösteren siyah-beyaz arşiv fotoğrafı"
   },
@@ -1004,8 +1004,8 @@ const STOPS = [
       39.7767
     ],
     "zoom": 8.5,
-    "pitch": 40,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/048-duzenli-orduya-gecis.webp",
     "alt": "Mustafa Kemal Paşa, 1 Kasım 1920’de Ankara’daki subay okulu töreninde birliklerle"
   },
@@ -1023,8 +1023,8 @@ const STOPS = [
       39.8147
     ],
     "zoom": 10.8,
-    "pitch": 40,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/049-birinci-inonu-muharebesi.webp",
     "alt": "Mustafa Kemal Paşa ve kurmayları Birinci İnönü sonrasında Bozüyük cephesinde"
   },
@@ -1042,8 +1042,8 @@ const STOPS = [
       39.9419
     ],
     "zoom": 13.5,
-    "pitch": 48,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/050-teskilat-i-esasiye-kanunu.webp",
     "alt": "Mustafa Kemal Paşa, Birinci TBMM genel kurul kürsüsünde milletvekillerine konuşurken"
   },
@@ -1060,9 +1060,9 @@ const STOPS = [
       -0.1378,
       51.5047
     ],
-    "zoom": 6.5,
-    "pitch": 40,
-    "bearing": -15,
+    "zoom": 8.5,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/051-londra-konferansi.webp",
     "alt": "Londra Konferansı’na katılan Türk heyetinden Yunus Nadi Bey, Cami Bey ve Bekir Sami Bey yan yana, 1921"
   },
@@ -1080,8 +1080,8 @@ const STOPS = [
       39.9419
     ],
     "zoom": 13.5,
-    "pitch": 48,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/052-istiklal-marsinin-kabulu.webp",
     "alt": "Cerîde-i Resmiye’nin 21 Mart 1921 sayısında yayımlanan İstiklâl Marşı metni"
   },
@@ -1098,9 +1098,9 @@ const STOPS = [
       37.6173,
       55.7558
     ],
-    "zoom": 6.0,
-    "pitch": 40,
-    "bearing": -15,
+    "zoom": 8.0,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/053-moskova-antlasmasi.webp",
     "alt": "16 Mart 1921’de Moskova Antlaşması’nın imzalanması ve belgelerin karşılıklı sunuluşu"
   },
@@ -1118,8 +1118,8 @@ const STOPS = [
       39.9283
     ],
     "zoom": 11.0,
-    "pitch": 40,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/054-ikinci-inonu-muharebesi.webp",
     "alt": "İnönü muharebe alanında zafer öncesi kurmay komutanlarla inceleme yapan Mustafa Kemal Paşa, 1921"
   },
@@ -1137,8 +1137,8 @@ const STOPS = [
       39.9412
     ],
     "zoom": 13.5,
-    "pitch": 48,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/055-ankarada-maarif-kongresi.webp",
     "alt": "1921 Maarif Kongresi’nin toplandığı Ankara’daki tarihî Maarif Vekâleti binasının dönem fotoğrafı"
   },
@@ -1156,8 +1156,8 @@ const STOPS = [
       39.7328
     ],
     "zoom": 10.5,
-    "pitch": 40,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/056-kutahya-eskisehir-ve-sakaryaya-cekilme.webp",
     "alt": "Temmuz 1921’de Kütahya–Eskişehir Muharebeleri sırasında Eskişehir’e giren Yunan süvari ve motorlu birlikleri"
   },
@@ -1175,8 +1175,8 @@ const STOPS = [
       39.9419
     ],
     "zoom": 13.0,
-    "pitch": 46,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/057-baskomutanlik-kanunu-ve-tekalif-i-milliye.webp",
     "alt": "Hâkimiyet-i Milliye gazetesinde Mustafa Kemal Paşa’nın 7 Ağustos 1921 başkomutanlık beyannamesi"
   },
@@ -1190,12 +1190,12 @@ const STOPS = [
     "stageIndex": 5,
     "roleType": "bizzat-sahada",
     "coords": [
-      32.0695,
-      39.6014
+      32.0258,
+      39.5892
     ],
-    "zoom": 10.5,
-    "pitch": 40,
-    "bearing": 12,
+    "zoom": 11.0,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/058-sakarya-meydan-muharebesi-gazi-ve-maresal.webp",
     "alt": "Mustafa Kemal Paşa, Fevzi Paşa ve İsmet Paşa 9 Eylül 1921’de Polatlı Zafer Tepe’de"
   },
@@ -1213,8 +1213,8 @@ const STOPS = [
       40.6013
     ],
     "zoom": 9.0,
-    "pitch": 40,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/059-kars-antlasmasi-ve-dogu-siniri.webp",
     "alt": "1921 Kars Antlaşması ile belirlenen Türkiye–Sovyet sınırını gösteren dönem haritası"
   },
@@ -1228,12 +1228,12 @@ const STOPS = [
     "stageIndex": 5,
     "roleType": "stratejik-yonetim",
     "coords": [
-      32.8438,
-      39.936
+      32.8543,
+      39.9419
     ],
-    "zoom": 12.5,
-    "pitch": 46,
-    "bearing": 12,
+    "zoom": 13.0,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/060-ankara-antlasmasi-ve-guney-cephesi.webp",
     "alt": "Mustafa Kemal Paşa, 13 Haziran 1921’de Ankara’da Fransız temsilci Franklin-Bouillon ile yürürken"
   },
@@ -1242,7 +1242,7 @@ const STOPS = [
     "id": "buyuk-taarruz-hazirligi-ve-aksehir-karargahi",
     "title": "Büyük Taarruz Hazırlığı ve Akşehir Karargâhı",
     "year": "Haziran–Temmuz 1922",
-    "region": "İzmit / Akşehir",
+    "region": "Akşehir / Konya",
     "stage": "VI. Kurtuluş Savaşı ve Cumhuriyet",
     "stageIndex": 5,
     "roleType": "bizzat-sahada",
@@ -1251,8 +1251,8 @@ const STOPS = [
       38.3556
     ],
     "zoom": 10.5,
-    "pitch": 40,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/061-buyuk-taarruz-hazirligi-ve-aksehir-karargahi.webp",
     "alt": "Mustafa Kemal Paşa, Mart 1922’de Batı Cephesi’nde İsmet Paşa, subaylar ve Sovyet heyetiyle teftiş sırasında"
   },
@@ -1266,12 +1266,12 @@ const STOPS = [
     "stageIndex": 5,
     "roleType": "bizzat-sahada",
     "coords": [
-      30.5544,
-      38.7455
+      30.4688,
+      38.6554
     ],
-    "zoom": 12.0,
-    "pitch": 46,
-    "bearing": 12,
+    "zoom": 11.8,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/062-buyuk-taarruz-ve-kocatepe.webp",
     "alt": "Başkomutan Mustafa Kemal Paşa 26 Ağustos 1922 sabahı Afyon Kocatepe’de Büyük Taarruz’u izlerken"
   },
@@ -1289,8 +1289,8 @@ const STOPS = [
       38.9297
     ],
     "zoom": 11.5,
-    "pitch": 40,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/063-baskomutanlik-meydan-muharebesi.webp",
     "alt": "Büyük Taarruz sonrasında esir alınan Yunan Generali Kimon Digenis ve kurmayları Türk subayları eşliğinde ilerlerken"
   },
@@ -1308,8 +1308,8 @@ const STOPS = [
       38.4189
     ],
     "zoom": 12.0,
-    "pitch": 46,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/064-izmirin-kurtulusu.webp",
     "alt": "9 Eylül 1922’de İzmir Hükûmet Konağı balkonunda Yüzbaşı Şerafettin ve süvari subayları Türk bayrağıyla"
   },
@@ -1327,8 +1327,8 @@ const STOPS = [
       40.3797
     ],
     "zoom": 12.0,
-    "pitch": 46,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/065-mudanya-ateskes-antlasmasi.webp",
     "alt": "İsmet Paşa ve Türk delegasyonunun Ekim 1922’de Mudanya Ateşkes Konferansı’na gelişini gösteren arşiv fotoğrafı"
   },
@@ -1346,8 +1346,8 @@ const STOPS = [
       39.9419
     ],
     "zoom": 13.5,
-    "pitch": 48,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/066-saltanatin-kaldirilmasi.webp",
     "alt": "Saltanatın kaldırılmasının ardından Kasım 1922’de Dolmabahçe Sarayı’nın arka kapısından ayrılan son Padişah Vahideddin"
   },
@@ -1365,8 +1365,8 @@ const STOPS = [
       40.763
     ],
     "zoom": 12.5,
-    "pitch": 46,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/067-izmit-basin-toplantisi.webp",
     "alt": "Gazi Mustafa Kemal Paşa 18 Ocak 1923’te basın toplantısı ve incelemeler kapsamında İzmit’te"
   },
@@ -1384,8 +1384,8 @@ const STOPS = [
       39.6486
     ],
     "zoom": 8.5,
-    "pitch": 40,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/068-karsiyaka-yemini-evliligi-ve-balikesir-hutbesi.webp",
     "alt": "Gazi Mustafa Kemal Paşa ve eşi Latife Hanım 1923 kış gezisinde dış mekânda yan yana dururken"
   },
@@ -1403,8 +1403,8 @@ const STOPS = [
       38.4211
     ],
     "zoom": 12.5,
-    "pitch": 46,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/069-izmir-iktisat-kongresi.webp",
     "alt": "Gazi Mustafa Kemal Paşa ile Kâzım Karabekir Paşa Şubat 1923’te İzmir’de karşılanırken"
   },
@@ -1421,9 +1421,9 @@ const STOPS = [
       6.6327,
       46.5236
     ],
-    "zoom": 7.5,
-    "pitch": 40,
-    "bearing": 12,
+    "zoom": 9.2,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/070-lozan-baris-antlasmasi.webp",
     "alt": "Lozan Barış Konferansı’nda İsmet Paşa başkanlığındaki Türk heyetinin 1923 tarihli grup fotoğrafı"
   },
@@ -1441,8 +1441,8 @@ const STOPS = [
       39.9415
     ],
     "zoom": 13.5,
-    "pitch": 48,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/071-dokuz-umde-ve-halk-firkasinin-kurulusu.webp",
     "alt": "Gazi Mustafa Kemal Paşa 1923’te koyu renk sivil takım elbise ve dik yaka kravatla portre pozunda"
   },
@@ -1456,12 +1456,12 @@ const STOPS = [
     "stageIndex": 5,
     "roleType": "kurucu-onculuk",
     "coords": [
-      32.8597,
-      39.9334
+      32.8543,
+      39.9419
     ],
-    "zoom": 11.5,
-    "pitch": 40,
-    "bearing": 12,
+    "zoom": 13.5,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/072-ankaranin-baskent-olusu.webp",
     "alt": "Ankara’nın başkent ilan edildiği Ekim 1923 tarihinde kentin görünümünü belgeleyen siyah-beyaz arşiv fotoğrafı"
   },
@@ -1479,8 +1479,8 @@ const STOPS = [
       39.9419
     ],
     "zoom": 13.8,
-    "pitch": 48,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/073-cumhuriyetin-ilani-ve-ilk-cumhurbaskanligi.webp",
     "alt": "Cumhuriyet’in ilanını konu alan 3 Kasım 1923 tarihli Resimli Gazete kapağında Gazi Mustafa Kemal Paşa"
   },
@@ -1498,8 +1498,8 @@ const STOPS = [
       39.9419
     ],
     "zoom": 13.8,
-    "pitch": 48,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/074-3-mart-1924-devrim-yasalari.webp",
     "alt": "Hilafetin kaldırılması ve 3 Mart 1924 yasalarını aktaran 8 Mart 1924 tarihli Resimli Gazete kapağı"
   },
@@ -1517,8 +1517,8 @@ const STOPS = [
       39.9419
     ],
     "zoom": 12.5,
-    "pitch": 46,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/075-1924-anayasasinin-kabulu.webp",
     "alt": "1924 Anayasası’nın kabul edildiği Ankara’daki Birinci Türkiye Büyük Millet Meclisi binasını gösteren siyah-beyaz arşiv fotoğrafı"
   },
@@ -1536,8 +1536,8 @@ const STOPS = [
       39.9427
     ],
     "zoom": 14.0,
-    "pitch": 48,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/076-turkiye-is-bankasinin-kurulusu.webp",
     "alt": "Ankara İstasyon Caddesi’nde kurulan iki katlı ilk Türkiye İş Bankası binası ve arkada inşa halindeki Ankara Palas"
   },
@@ -1554,9 +1554,9 @@ const STOPS = [
       30.0489,
       38.9156
     ],
-    "zoom": 7.2,
-    "pitch": 40,
-    "bearing": -15,
+    "zoom": 9.2,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/077-dumlupinar-toreni-ve-sonbahar-yurt-gezisi.webp",
     "alt": "Gazi Mustafa Kemal Paşa, 1924 Sonbahar Yurt Gezisi sırasında Samsun açıklarında Hamidiye kruvazörü mürettebatıyla"
   },
@@ -1574,8 +1574,8 @@ const STOPS = [
       39.9411
     ],
     "zoom": 13.0,
-    "pitch": 46,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/078-terakkiperver-firka-seyh-sait-ve-takrir-i-sukun.webp",
     "alt": "Terakkiperver Cumhuriyet Fırkası’nın kurucuları Adnan Adıvar, Ali Fuat Cebesoy, Kâzım Karabekir, Rauf Orbay ve Refet Bele"
   },
@@ -1593,8 +1593,8 @@ const STOPS = [
       39.9402
     ],
     "zoom": 13.0,
-    "pitch": 46,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/079-gazi-orman-ciftligi-ve-modern-tarim.webp",
     "alt": "Gazi Orman Çiftliği’nin kuruluşunda Ankara bozkırına kurulan ilk çadırları gösteren 5 Haziran 1925 tarihli arşiv fotoğrafı"
   },
@@ -1612,8 +1612,8 @@ const STOPS = [
       41.9781
     ],
     "zoom": 9.0,
-    "pitch": 40,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/080-kastamonu-ve-inebolu-yurt-gezisi.webp",
     "alt": "Gazi Mustafa Kemal Paşa, 24 Ağustos 1925’te Kastamonu Belediye binasından mareşal üniformasıyla çıkarken"
   },
@@ -1631,8 +1631,8 @@ const STOPS = [
       39.9419
     ],
     "zoom": 13.8,
-    "pitch": 48,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/081-ankara-adliye-hukuk-mektebinin-acilisi.webp",
     "alt": "Mustafa Kemal Paşa, 5 Kasım 1925’te Ankara Adliye Hukuk Mektebi’nin açılış gününde öğretim kadrosu ve öğrencilerle"
   },
@@ -1650,8 +1650,8 @@ const STOPS = [
       39.9411
     ],
     "zoom": 13.8,
-    "pitch": 48,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/082-sapka-ve-tekke-zaviyeler-kanunlari.webp",
     "alt": "Gazi Mustafa Kemal Paşa, 1925 Sonbahar’ında elinde şapkasıyla halka sesleniş ve geziler sırasında"
   },
@@ -1669,8 +1669,8 @@ const STOPS = [
       39.9411
     ],
     "zoom": 13.5,
-    "pitch": 48,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/083-uluslararasi-takvim-ve-saat-kabulu.webp",
     "alt": "Ankara Kalesi burcu üzerindeki tarihî Ankara Saat Kulesi’ni gösteren siyah-beyaz arşiv fotoğrafı"
   },
@@ -1688,8 +1688,8 @@ const STOPS = [
       39.9411
     ],
     "zoom": 13.8,
-    "pitch": 48,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/084-turk-medeni-kanunu-ve-hukuk-devrimi.webp",
     "alt": "1926 tarihli Türk Kanunu Medenisi’nin altın yaldızlı özgün cilt kapağını gösteren arşiv görseli"
   },
@@ -1707,8 +1707,8 @@ const STOPS = [
       39.9411
     ],
     "zoom": 13.0,
-    "pitch": 46,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/085-kabotaj-kanunu-ve-denizlerde-bagimsizlik.webp",
     "alt": "Seyr-i Sefain İdaresi’ne bağlı Gülcemal yolcu vapurunun İstanbul rıhtımındaki sepya arşiv fotoğrafı"
   },
@@ -1726,8 +1726,8 @@ const STOPS = [
       38.4237
     ],
     "zoom": 11.0,
-    "pitch": 40,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/086-izmir-suikast-girisimi.webp",
     "alt": "1926 İzmir suikast davası sürecinde İstiklâl Mahkemesi üyeleri açık otomobil içinde birlikte ilerlerken"
   },
@@ -1745,8 +1745,8 @@ const STOPS = [
       41.0392
     ],
     "zoom": 13.5,
-    "pitch": 48,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/087-sekiz-yil-sonra-istanbula-ilk-donus.webp",
     "alt": "1 Temmuz 1927’de İstanbul’a dönüş yolunda Ertuğrul yatı güvertesinde elinde dürbünle Boğaz’ı izleyen Gazi Mustafa Kemal Paşa"
   },
@@ -1764,8 +1764,8 @@ const STOPS = [
       39.9411
     ],
     "zoom": 14.0,
-    "pitch": 48,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/088-nutukun-okunmasi.webp",
     "alt": "Gazi Mustafa Kemal Paşa, Ekim 1927’de Türkiye Büyük Millet Meclisi kürsüsünde Nutuk’u okurken"
   },
@@ -1783,8 +1783,8 @@ const STOPS = [
       39.9411
     ],
     "zoom": 13.5,
-    "pitch": 48,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/089-anayasada-laiklik-adimi.webp",
     "alt": "Osmanlıca kitabeli İkinci Meclis Genel Kurul Salonu’nda milletvekilleri 1920’li yıllarda yasama oturumunda"
   },
@@ -1793,7 +1793,7 @@ const STOPS = [
     "id": "sarayburnu-mujdesi-ve-yeni-harf-gezileri",
     "title": "Sarayburnu Müjdesi ve Yeni Harf Gezileri",
     "year": "Ağustos–Eylül 1928",
-    "region": "Sarayburnu / Sivas",
+    "region": "Sarayburnu / İstanbul",
     "stage": "VII. Cumhuriyet, Devrimler ve Son Dönem",
     "stageIndex": 6,
     "roleType": "bizzat-sahada",
@@ -1802,8 +1802,8 @@ const STOPS = [
       41.0169
     ],
     "zoom": 12.5,
-    "pitch": 46,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/090-sarayburnu-mujdesi-ve-yeni-harf-gezileri.webp",
     "alt": "Gazi Mustafa Kemal Paşa’nın 20 Eylül 1928’de Kayseri’de kara tahta başında yeni Türk harflerini gösterdiği arşiv fotoğrafı"
   },
@@ -1821,8 +1821,8 @@ const STOPS = [
       39.9411
     ],
     "zoom": 13.8,
-    "pitch": 48,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/091-yeni-turk-harfleri-ve-millet-mektepleri.webp",
     "alt": "22 Kasım 1928 tarihinde belediye binası önündeki yeni Türk alfabesi afişini inceleyen iki yurttaş"
   },
@@ -1839,9 +1839,9 @@ const STOPS = [
       37.0019,
       39.7408
     ],
-    "zoom": 7.5,
-    "pitch": 40,
-    "bearing": 12,
+    "zoom": 9.5,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/092-merkez-bankasi-ve-demiryolu-hamlesi.webp",
     "alt": "31 Ağustos 1930 tarihli Milliyet gazetesinin Sivas demir yolu açılışı manşetli ilk sayfası"
   },
@@ -1859,8 +1859,8 @@ const STOPS = [
       40.6647
     ],
     "zoom": 13.8,
-    "pitch": 48,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/093-yalova-termal-ve-yuruyen-kosk.webp",
     "alt": "Gazi Mustafa Kemal, Yalova Millet Çiftliği’ndeki Yürüyen Köşk önünde heyetiyle birlikte otururken, 1930"
   },
@@ -1869,17 +1869,17 @@ const STOPS = [
     "id": "serbest-cumhuriyet-firkasi-denemesi",
     "title": "Serbest Cumhuriyet Fırkası Denemesi",
     "year": "Ağustos–Kasım 1930",
-    "region": "Yalova / Ankara",
+    "region": "Yalova Termal / Ankara",
     "stage": "VII. Cumhuriyet, Devrimler ve Son Dönem",
     "stageIndex": 6,
     "roleType": "kurucu-onculuk",
     "coords": [
-      29.2769,
-      40.655
+      29.1747,
+      40.6036
     ],
-    "zoom": 11.0,
-    "pitch": 40,
-    "bearing": 12,
+    "zoom": 12.2,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/094-serbest-cumhuriyet-firkasi-denemesi.webp",
     "alt": "Gazi Mustafa Kemal Yalova’da Ali Fethi Okyar ve kızı Nermin Hanım ile birlikte oturuyor"
   },
@@ -1896,9 +1896,9 @@ const STOPS = [
       32.4846,
       37.8714
     ],
-    "zoom": 7.0,
-    "pitch": 40,
-    "bearing": -15,
+    "zoom": 8.5,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/095-buyuk-anadolu-inceleme-gezisi.webp",
     "alt": "Gazi Mustafa Kemal büyük yurt gezisi sırasında Tokat’ta yaşlı bir yurttaşı dinliyor"
   },
@@ -1916,8 +1916,8 @@ const STOPS = [
       39.8892
     ],
     "zoom": 13.5,
-    "pitch": 48,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/096-turk-tarihi-tetkik-cemiyetinin-kurulusu.webp",
     "alt": "Gazi Mustafa Kemal ve İsmet İnönü, Birinci Türk Tarih Kongresi oturumunda yan yana"
   },
@@ -1935,8 +1935,8 @@ const STOPS = [
       39.9331
     ],
     "zoom": 14.0,
-    "pitch": 48,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/097-halkevlerinin-acilisi.webp",
     "alt": "Ankara’da Namazgâh Tepesi üzerindeki Ankara Halkevi ve Etnografya Müzesi kompleksinin siyah-beyaz arşiv görünümü"
   },
@@ -1953,9 +1953,9 @@ const STOPS = [
       6.1432,
       46.2044
     ],
-    "zoom": 6.5,
-    "pitch": 40,
-    "bearing": 12,
+    "zoom": 9.0,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/098-turkiyenin-milletler-cemiyetine-girisi.webp",
     "alt": "19 Temmuz 1932 tarihli Milliyet gazetesinin “Türkiye Cemiyeti Akvamda” manşetli ilk sayfası"
   },
@@ -1973,8 +1973,8 @@ const STOPS = [
       41.0392
     ],
     "zoom": 13.8,
-    "pitch": 48,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/099-turk-dili-tetkik-cemiyeti-ve-kurultay.webp",
     "alt": "Dolmabahçe Sarayı Muayede Salonu’nda Birinci Türk Dil Kurultayı oturumuna katılan kalabalık delege topluluğu"
   },
@@ -1992,8 +1992,8 @@ const STOPS = [
       41.0119
     ],
     "zoom": 13.0,
-    "pitch": 46,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/100-1933-universite-reformu.webp",
     "alt": "Gazi Mustafa Kemal’in 15 Aralık 1930’da İstanbul Darülfünunu Hukuk Fakültesi amfisinde öğrencilerle oturduğu siyah-beyaz fotoğraf"
   },
@@ -2011,8 +2011,8 @@ const STOPS = [
       39.9369
     ],
     "zoom": 13.8,
-    "pitch": 48,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/101-onuncu-yil-nutku.webp",
     "alt": "Gazi Mustafa Kemal, 29 Ekim 1933 Onuncu Yıl töreninde Ankara Hipodromu tribününde devlet erkânıyla"
   },
@@ -2029,9 +2029,9 @@ const STOPS = [
       23.7275,
       37.9838
     ],
-    "zoom": 6.5,
-    "pitch": 40,
-    "bearing": 12,
+    "zoom": 9.0,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/102-balkan-antanti.webp",
     "alt": "Balkan Antantı’nın imzalanışını “Balkan misakı dün Atinada imzalandı” manşetiyle duyuran 10 Şubat 1934 tarihli Milliyet gazetesi"
   },
@@ -2049,8 +2049,8 @@ const STOPS = [
       39.9392
     ],
     "zoom": 13.5,
-    "pitch": 48,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/103-birinci-bes-yillik-sanayi-plani.webp",
     "alt": "Gazi Mustafa Kemal, 1934 Sümerbank sergisinde Afet İnan ve Celal Bayar ile sanayi standını incelerken"
   },
@@ -2068,8 +2068,8 @@ const STOPS = [
       39.9411
     ],
     "zoom": 13.8,
-    "pitch": 48,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/104-soyadi-kanunu-ve-ataturk-soyadi.webp",
     "alt": "Soyadı Kanunu sonrası Atatürk’e verilen 993 815 seri numaralı tarihî nüfus hüviyet cüzdanı"
   },
@@ -2087,8 +2087,8 @@ const STOPS = [
       39.9411
     ],
     "zoom": 13.5,
-    "pitch": 48,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/105-turk-kadinina-siyasi-haklar.webp",
     "alt": "Kadınlara milletvekili seçilme hakkını “Türk kadınlığının bayram günü” manşetiyle duyuran 7 Aralık 1934 tarihli Ulus gazetesi"
   },
@@ -2106,8 +2106,8 @@ const STOPS = [
       40.9725
     ],
     "zoom": 13.8,
-    "pitch": 48,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/106-florya-deniz-kosku-ve-halkla-yasam.webp",
     "alt": "Cumhurbaşkanı Atatürk’ün Florya sahilinde denizde yüzerken çekilmiş siyah beyaz arşiv fotoğrafı"
   },
@@ -2125,8 +2125,8 @@ const STOPS = [
       39.9317
     ],
     "zoom": 13.5,
-    "pitch": 48,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/107-dil-ve-tarih-cografya-fakultesi.webp",
     "alt": "Ankara Üniversitesi Dil ve Tarih-Coğrafya Fakültesi binasının cephesindeki özdeyişle çekilmiş dönem fotoğrafı"
   },
@@ -2143,9 +2143,9 @@ const STOPS = [
       6.9106,
       46.4312
     ],
-    "zoom": 6.5,
-    "pitch": 40,
-    "bearing": 12,
+    "zoom": 9.5,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/108-montro-bogazlar-sozlesmesi.webp",
     "alt": "Montrö Sözleşmesi sonrasında Çanakkale Boğazı bölgesine giren Türk subayının vatandaşlarca çiçeklerle karşılanışı"
   },
@@ -2163,8 +2163,8 @@ const STOPS = [
       39.9411
     ],
     "zoom": 13.5,
-    "pitch": 48,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/109-alti-ilkenin-anayasaya-girisi.webp",
     "alt": "Atatürk’ün 1935 Kurultayında altı ilkenin çerçevesini sunduğu meclis oturumundan arşiv fotoğrafı"
   },
@@ -2182,8 +2182,8 @@ const STOPS = [
       40.9904
     ],
     "zoom": 12.5,
-    "pitch": 46,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/110-ciftliklerini-milletine-ve-hazineye-bagisi.webp",
     "alt": "Atatürk’ün Haziran 1937 Trabzon ziyaretinde vatandaşlar ve devlet erkânıyla selamlaşma anı"
   },
@@ -2200,9 +2200,9 @@ const STOPS = [
       51.4231,
       35.8172
     ],
-    "zoom": 6.0,
-    "pitch": 40,
-    "bearing": -15,
+    "zoom": 8.5,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/111-sadabat-pakti.webp",
     "alt": "8 Temmuz 1937’de Sadabat Paktı’nın imzalandığı Tahran’daki Sadabat Sarayı Beyaz Köşk’ün bahçe cephesi ve arka plandaki dağlar"
   },
@@ -2220,8 +2220,8 @@ const STOPS = [
       37.9098
     ],
     "zoom": 13.0,
-    "pitch": 46,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/112-nazilli-basma-fabrikasinin-acilisi.webp",
     "alt": "1937 Sümerbank albümünden açılışı Atatürk tarafından yapılan Nazilli Basma Fabrikası yerleşkesinin görünümü"
   },
@@ -2239,8 +2239,8 @@ const STOPS = [
       39.7505
     ],
     "zoom": 13.5,
-    "pitch": 48,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/113-geometri-kitabi-ve-sivas-lisesi-dersi.webp",
     "alt": "Atatürk’ün yazdığı ve 1937’de İstanbul Devlet Basımevi’nce yayımlanan Geometri kılavuzunun özgün kapağı"
   },
@@ -2258,8 +2258,8 @@ const STOPS = [
       38.9009
     ],
     "zoom": 7.8,
-    "pitch": 40,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/114-son-dogu-gezisi-ve-singec-koprusu.webp",
     "alt": "Atatürk’ün Tunceli Singeç Köprüsü açılışında Celal Bayar ve Sabiha Gökçen ile kurdele kesim anı"
   },
@@ -2277,8 +2277,8 @@ const STOPS = [
       40.1997
     ],
     "zoom": 13.0,
-    "pitch": 46,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/115-bursa-merinos-fabrikasinin-acilisi.webp",
     "alt": "Atatürk’ün Bursa Merinos Fabrikası açılış töreninde dokuma makineleri arasında ilerlerken çekilen fotoğrafı"
   },
@@ -2296,8 +2296,8 @@ const STOPS = [
       36.8064
     ],
     "zoom": 9.0,
-    "pitch": 40,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/116-mersin-ve-adana-son-guney-gezisi.webp",
     "alt": "Atatürk’ün 24 Mayıs 1938 son Adana ziyaretinde protokol heyetiyle yan yana durduğu fotoğraf"
   },
@@ -2315,8 +2315,8 @@ const STOPS = [
       36.2023
     ],
     "zoom": 9.0,
-    "pitch": 40,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/117-hatay-devletinin-kurulusu.webp",
     "alt": "Türk süvari birliklerinin 6 Temmuz 1938’de karşılama takı altından Antakya’ya giriş anı"
   },
@@ -2334,8 +2334,8 @@ const STOPS = [
       41.0385
     ],
     "zoom": 13.8,
-    "pitch": 48,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/118-savarona-gunleri-ve-vasiyetnamesi.webp",
     "alt": "Atatürk’ün 1 Haziran 1938’de Savarona yatındaki salonda dinlenirken çekilmiş arşiv fotoğrafı"
   },
@@ -2353,8 +2353,8 @@ const STOPS = [
       41.0392
     ],
     "zoom": 14.5,
-    "pitch": 48,
-    "bearing": -15,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/119-dolmabahce-sarayinda-vefati.webp",
     "alt": "19 Kasım 1938’de Atatürk’ün Türk bayrağına sarılı naaşının Dolmabahçe Sarayı kapısından törenle çıkışı"
   },
@@ -2372,8 +2372,8 @@ const STOPS = [
       39.925
     ],
     "zoom": 14.5,
-    "pitch": 48,
-    "bearing": 12,
+    "pitch": 30,
+    "bearing": 0,
     "image": "optimize-120/120-etnografya-muzesinden-anitkabire.webp",
     "alt": "10 Kasım 1953’te Etnografya Müzesinden Anıtkabir’e nakil kortejinde yürüyen devlet erkânı"
   }
@@ -2552,7 +2552,350 @@ const STOPS = [
     };
   }
 
-  // 5. MapLibre Initialization
+  // 5. MapLibre Initialization & Turkish Cartographic Localization
+  const TR_MAP_LABELS = {
+    // Kıta ve Denizler
+    'Europe': 'Avrupa',
+    'Asia': 'Asya',
+    'Africa': 'Afrika',
+    'Black Sea': 'Karadeniz',
+    'Mediterranean Sea': 'Akdeniz',
+    'Aegean Sea': 'Ege Denizi',
+    'Sea of Marmara': 'Marmara Denizi',
+    'Caspian Sea': 'Hazar Denizi',
+    'Red Sea': 'Kızıldeniz',
+    'Adriatic Sea': 'Adriyatik Denizi',
+    'Ionian Sea': 'İyon Denizi',
+    'Tyrrhenian Sea': 'Tiren Denizi',
+    'Sea of Azov': 'Azak Denizi',
+    'Levantine Sea': 'Doğu Akdeniz',
+    'Sea of Crete': 'Girit Denizi',
+    'Thracian Sea': 'Trakya Denizi',
+    'North Sea': 'Kuzey Denizi',
+    'English Channel': 'Manş Denizi',
+    'Persian Gulf': 'Basra Körfezi',
+    'Gulf of Sidra': 'Sidre Körfezi',
+    'Bosphorus': 'İstanbul Boğazı',
+    'Strait of Istanbul': 'İstanbul Boğazı',
+    'Dardanelles': 'Çanakkale Boğazı',
+    'Lake Van': 'Van Gölü',
+    'Lake Tuz': 'Tuz Gölü',
+    'Lake Geneva': 'Cenevre Gölü',
+    'Lake Beyşehir': 'Beyşehir Gölü',
+    'Lake Eğirdir': 'Eğirdir Gölü',
+    'Lake İznik': 'İznik Gölü',
+    // Ülkeler
+    'Turkey': 'Türkiye',
+    'Türkiye': 'Türkiye',
+    'Greece': 'Yunanistan',
+    'Bulgaria': 'Bulgaristan',
+    'North Macedonia': 'Kuzey Makedonya',
+    'Macedonia': 'Kuzey Makedonya',
+    'Albania': 'Arnavutluk',
+    'Kosovo': 'Kosova',
+    'Serbia': 'Sırbistan',
+    'Montenegro': 'Karadağ',
+    'Bosnia and Herzegovina': 'Bosna-Hersek',
+    'Croatia': 'Hırvatistan',
+    'Slovenia': 'Slovenya',
+    'Romania': 'Romanya',
+    'Moldova': 'Moldova',
+    'Ukraine': 'Ukrayna',
+    'Russia': 'Rusya',
+    'Russian Federation': 'Rusya',
+    'Belarus': 'Belarus',
+    'Poland': 'Polonya',
+    'Germany': 'Almanya',
+    'France': 'Fransa',
+    'United Kingdom': 'Birleşik Krallık',
+    'Great Britain': 'Büyük Britanya',
+    'England': 'İngiltere',
+    'Belgium': 'Belçika',
+    'Netherlands': 'Hollanda',
+    'Luxembourg': 'Lüksemburg',
+    'Switzerland': 'İsviçre',
+    'Austria': 'Avusturya',
+    'Czechia': 'Çekya',
+    'Czech Republic': 'Çekya',
+    'Slovakia': 'Slovakya',
+    'Hungary': 'Macaristan',
+    'Italy': 'İtalya',
+    'Spain': 'İspanya',
+    'Portugal': 'Portekiz',
+    'Denmark': 'Danimarka',
+    'Sweden': 'İsveç',
+    'Norway': 'Norveç',
+    'Finland': 'Finlandiya',
+    'Cyprus': 'Kıbrıs',
+    'Syria': 'Suriye',
+    'Iraq': 'Irak',
+    'Iran': 'İran',
+    'Georgia': 'Gürcistan',
+    'Armenia': 'Ermenistan',
+    'Azerbaijan': 'Azerbaycan',
+    'Lebanon': 'Lübnan',
+    'Jordan': 'Ürdün',
+    'Israel': 'İsrail',
+    'Palestine': 'Filistin',
+    'Egypt': 'Mısır',
+    'Libya': 'Libya',
+    'Tunisia': 'Tunus',
+    'Algeria': 'Cezayir',
+    'Saudi Arabia': 'Suudi Arabistan',
+    'Kuwait': 'Kuveyt',
+    'Kazakhstan': 'Kazakistan',
+    'Turkmenistan': 'Türkmenistan',
+    // Tarihî ve Önemli Şehirler / Bölgeler
+    'Istanbul': 'İstanbul',
+    'Izmir': 'İzmir',
+    'Izmit': 'İzmit',
+    'Eskisehir': 'Eskişehir',
+    'Diyarbakir': 'Diyarbakır',
+    'Canakkale': 'Çanakkale',
+    'Balikesir': 'Balıkesir',
+    'Kirsehir': 'Kırşehir',
+    'Kutahya': 'Kütahya',
+    'Aydin': 'Aydın',
+    'Mugla': 'Muğla',
+    'Tekirdag': 'Tekirdağ',
+    'Kirklareli': 'Kırklareli',
+    'Sanliurfa': 'Şanlıurfa',
+    'Gaziantep': 'Gaziantep',
+    'Elazig': 'Elazığ',
+    'Bingol': 'Bingöl',
+    'Mus': 'Muş',
+    'Agri': 'Ağrı',
+    'Igdir': 'Iğdır',
+    'Corum': 'Çorum',
+    'Cankiri': 'Çankırı',
+    'Nigde': 'Niğde',
+    'Nevsehir': 'Nevşehir',
+    'Usak': 'Uşak',
+    'Thessaloniki': 'Selanik',
+    'Θεσσαλονίκη': 'Selanik',
+    'Langadas': 'Langaza',
+    'Λαγκαδάς': 'Langaza',
+    'Bitola': 'Manastır',
+    'Битола': 'Manastır',
+    'Skopje': 'Üsküp',
+    'Скопје': 'Üsküp',
+    'Ohrid': 'Ohri',
+    'Athens': 'Atina',
+    'Αθήνα': 'Atina',
+    'Piraeus': 'Pire',
+    'Patras': 'Patra',
+    'Larissa': 'Yenişehir (Larisa)',
+    'Ioannina': 'Yanya',
+    'Kavala': 'Kavala',
+    'Komotini': 'Gümülcine',
+    'Xanthi': 'İskeçe',
+    'Alexandroupoli': 'Dedeağaç',
+    'Didymoteicho': 'Dimetoka',
+    'Rhodes': 'Rodos',
+    'Crete': 'Girit',
+    'Heraklion': 'Kandiye',
+    'Lesbos': 'Midilli',
+    'Chios': 'Sakız',
+    'Samos': 'Sisam',
+    'Sofia': 'Sofya',
+    'София': 'Sofya',
+    'Plovdiv': 'Filibe',
+    'Пловдив': 'Filibe',
+    'Varna': 'Varna',
+    'Burgas': 'Burgaz',
+    'Ruse': 'Rusçuk',
+    'Stara Zagora': 'Eski Zağra',
+    'Pristina': 'Priştine',
+    'Prizren': 'Prizren',
+    'Tirana': 'Tiran',
+    'Belgrade': 'Belgrad',
+    'Bucharest': 'Bükreş',
+    'Constanta': 'Köstence',
+    'Constanța': 'Köstence',
+    'Damascus': 'Şam',
+    'دمشق': 'Şam',
+    'Aleppo': 'Halep',
+    'حلب': 'Halep',
+    'Homs': 'Humus',
+    'Hama': 'Hama',
+    'Latakia': 'Lazkiye',
+    'Idlib': 'İdlib',
+    'Daraa': 'Dera',
+    'Qatma': 'Katma',
+    'Tripoli': 'Trablusgarp',
+    'طرابلس': 'Trablusgarp',
+    'Benghazi': 'Bingazi',
+    'بنغازي': 'Bingazi',
+    'Derna': 'Derne',
+    'درنة': 'Derne',
+    'Tobruk': 'Tobruk',
+    'طبرق': 'Tobruk',
+    'Misrata': 'Misrata',
+    'Cairo': 'Kahire',
+    'Alexandria': 'İskenderiye',
+    'Port Said': 'Port Said',
+    'Suez': 'Süveyş',
+    'Beirut': 'Beyrut',
+    'Jerusalem': 'Kudüs',
+    'Amman': 'Amman',
+    'Baghdad': 'Bağdat',
+    'Mosul': 'Musul',
+    'Kirkuk': 'Kerkük',
+    'Erbil': 'Erbil',
+    'Basra': 'Basra',
+    'Tehran': 'Tahran',
+    'تهران': 'Tahran',
+    'Tabriz': 'Tebriz',
+    'Isfahan': 'İsfahan',
+    'Shiraz': 'Şiraz',
+    'Gyumri': 'Gümrü',
+    'Գյումրի': 'Gümrü',
+    'Yerevan': 'Erivan',
+    'Երևան': 'Erivan',
+    'Tbilisi': 'Tiflis',
+    'Batumi': 'Batum',
+    'Baku': 'Bakü',
+    'Nakhchivan': 'Nahçıvan',
+    'London': 'Londra',
+    'Paris': 'Paris',
+    'Amiens': 'Amiens (Pikardi)',
+    'Picardy': 'Pikardi',
+    'Picardie': 'Pikardi',
+    'Marseille': 'Marsilya',
+    'Lyon': 'Lyon',
+    'Brussels': 'Brüksel',
+    'Berlin': 'Berlin',
+    'Munich': 'Münih',
+    'Frankfurt': 'Frankfurt',
+    'Hamburg': 'Hamburg',
+    'Cologne': 'Köln',
+    'Dresden': 'Dresden',
+    'Karlovy Vary': 'Karlsbad (Karlovy Vary)',
+    'Prague': 'Prag',
+    'Praha': 'Prag',
+    'Vienna': 'Viyana',
+    'Wien': 'Viyana',
+    'Budapest': 'Budapeşte',
+    'Warsaw': 'Varşova',
+    'Geneva': 'Cenevre',
+    'Genève': 'Cenevre',
+    'Lausanne': 'Lozan',
+    'Montreux': 'Montrö',
+    'Bern': 'Bern',
+    'Zurich': 'Zürih',
+    'Zürich': 'Zürih',
+    'Rome': 'Roma',
+    'Roma': 'Roma',
+    'Milan': 'Milano',
+    'Venice': 'Venedik',
+    'Naples': 'Napoli',
+    'Moscow': 'Moskova',
+    'Москва': 'Moskova',
+    'Saint Petersburg': 'St. Petersburg',
+    'Kyiv': 'Kiev',
+    'Odesa': 'Odesa',
+    'Odessa': 'Odesa',
+    'Sevastopol': 'Sivastopol',
+    'Nicosia': 'Lefkoşa',
+    'Limassol': 'Limasol',
+    'Famagusta': 'Gazimağusa',
+  };
+
+  function buildTurkishLabelExpression() {
+    const baseName = ['coalesce', ['get', 'name:tr'], ['get', 'name:en'], ['get', 'name:latin'], ['get', 'name']];
+    const matchExpr = ['match', baseName];
+    for (const [foreignName, trName] of Object.entries(TR_MAP_LABELS)) {
+      matchExpr.push(foreignName, trName);
+    }
+    matchExpr.push(baseName);
+    return matchExpr;
+  }
+
+  function localizeMapLabelsToTurkish(mapInstance) {
+    const style = mapInstance.getStyle();
+    if (!style || !Array.isArray(style.layers)) return;
+
+    const hiddenMicroLayers = new Set([
+      'housenumber',
+      'roadname_minor',
+      'roadname_sec',
+      'roadname_pri',
+      'roadname_major',
+      'poi_stadium',
+      'poi_park',
+      'place_hamlet',
+      'place_suburbs',
+      'place_villages',
+    ]);
+    const trLabelExpr = buildTurkishLabelExpression();
+
+    for (const layer of style.layers) {
+      if (layer.type !== 'symbol') continue;
+      if (hiddenMicroLayers.has(layer.id)) {
+        try {
+          mapInstance.setLayoutProperty(layer.id, 'visibility', 'none');
+        } catch (_err) {
+          // ignore
+        }
+        continue;
+      }
+      const srcLayer = layer['source-layer'] || '';
+      if (srcLayer === 'places' || srcLayer === 'water') {
+        try {
+          mapInstance.setLayoutProperty(layer.id, 'text-field', trLabelExpr);
+        } catch (_err) {
+          // ignore
+        }
+      } else if (srcLayer === 'roads' || srcLayer === 'pois') {
+        try {
+          mapInstance.setLayoutProperty(
+            layer.id,
+            'text-field',
+            ['coalesce', ['get', 'name:tr'], ['get', 'name:en'], ['get', 'name:latin'], '']
+          );
+        } catch (_err) {
+          // ignore
+        }
+      }
+    }
+  }
+
+  function updateStopsLayerForEra(stageIndex) {
+    if (!map || !mapReady || !map.getLayer('all-stops-layer')) return;
+    if (isMapExplore || inOverview) {
+      map.setPaintProperty('all-stops-layer', 'circle-opacity', 0.56);
+      map.setPaintProperty('all-stops-layer', 'circle-radius', [
+        'interpolate', ['linear'], ['zoom'], 4, 3.0, 10, 4.6, 14, 6.0,
+      ]);
+      return;
+    }
+    map.setPaintProperty('all-stops-layer', 'circle-opacity', [
+      'case',
+      ['==', ['get', 'stageIndex'], stageIndex],
+      0.72,
+      0.14,
+    ]);
+    map.setPaintProperty('all-stops-layer', 'circle-radius', [
+      'case',
+      ['==', ['get', 'stageIndex'], stageIndex],
+      ['interpolate', ['linear'], ['zoom'], 4, 3.4, 10, 5.0, 14, 6.2],
+      ['interpolate', ['linear'], ['zoom'], 4, 2.0, 10, 3.2, 14, 4.2],
+    ]);
+  }
+
+  let activeMarkerLabelEl = null;
+  let activeMarkerTagEl = null;
+
+  function updateActiveMarkerLabel(stop) {
+    if (!activeMarkerLabelEl || !stop) return;
+    activeMarkerLabelEl.textContent = `${stop.index}. ${stop.region}`;
+    if (activeMarkerTagEl) {
+      const isDiplomatic = stop.roleType === 'stratejik-yonetim';
+      activeMarkerTagEl.textContent = isDiplomatic ? 'Stratejik / Diplomatik Merkez' : '';
+      activeMarkerTagEl.hidden = !isDiplomatic;
+    }
+  }
+
   function initMap() {
     if (!window.maplibregl || !mapEl) {
       showMapStatus('Harita kütüphanesi yüklenemedi; anlatı ve tüm duraklar metin olarak kullanılabilir.');
@@ -2581,6 +2924,9 @@ const STOPS = [
         const canvas = map.getCanvas();
         if (canvas) canvas.setAttribute('tabindex', '-1');
 
+        // Localize basemap labels to Turkish and remove unreadable non-Latin micro clutter
+        localizeMapLabelsToTurkish(map);
+
         const layers = map.getStyle().layers || [];
         const firstSymbolId = layers.find((l) => l.type === 'symbol')?.id;
 
@@ -2596,6 +2942,7 @@ const STOPS = [
               year: s.year,
               region: s.region,
               stageIndex: s.stageIndex,
+              roleType: s.roleType,
             },
             geometry: { type: 'Point', coordinates: s.coords },
           })),
@@ -2637,19 +2984,41 @@ const STOPS = [
             source: 'all-stops',
             paint: {
               'circle-radius': ['interpolate', ['linear'], ['zoom'], 4, 2.8, 10, 4.5, 14, 6],
-              'circle-color': '#d4ae5e',
-              'circle-opacity': 0.42,
+              'circle-color': [
+                'case',
+                ['==', ['get', 'roleType'], 'stratejik-yonetim'],
+                '#e0a96d',
+                '#d4ae5e',
+              ],
+              'circle-opacity': 0.45,
               'circle-stroke-width': 1,
               'circle-stroke-color': '#0d0c0b',
-              'circle-stroke-opacity': 0.65,
+              'circle-stroke-opacity': 0.7,
             },
           },
           firstSymbolId
         );
 
-        const markerEl = document.createElement('div');
-        markerEl.className = 'active-stop-marker';
-        activeMarker = new maplibregl.Marker({ element: markerEl }).setLngLat(STOPS[0].coords).addTo(map);
+        const markerWrap = document.createElement('div');
+        markerWrap.className = 'active-stop-marker';
+
+        const badge = document.createElement('div');
+        badge.className = 'active-stop-badge';
+        activeMarkerLabelEl = document.createElement('span');
+        activeMarkerLabelEl.className = 'active-stop-badge__place';
+        activeMarkerTagEl = document.createElement('span');
+        activeMarkerTagEl.className = 'active-stop-badge__tag';
+        activeMarkerTagEl.hidden = true;
+        badge.append(activeMarkerLabelEl, activeMarkerTagEl);
+
+        const dot = document.createElement('span');
+        dot.className = 'active-stop-dot';
+        markerWrap.append(badge, dot);
+
+        updateActiveMarkerLabel(STOPS[0]);
+        activeMarker = new maplibregl.Marker({ element: markerWrap, anchor: 'center' })
+          .setLngLat(STOPS[0].coords)
+          .addTo(map);
 
         map.on('mouseenter', 'all-stops-layer', () => {
           if (isMapExplore) map.getCanvas().style.cursor = 'pointer';
@@ -2665,7 +3034,7 @@ const STOPS = [
           if (!stop) return;
           if (activePopup) activePopup.remove();
           const container = document.createElement('div');
-          container.innerHTML = `<div class="map-popup__meta">${escapeHtml(stop.index)}. Durak — ${escapeHtml(stop.year)}</div><div class="map-popup__title">${escapeHtml(stop.title)}</div>`;
+          container.innerHTML = `<div class="map-popup__meta">${escapeHtml(stop.index)}. Durak — ${escapeHtml(stop.year)} • ${escapeHtml(stop.region)}</div><div class="map-popup__title">${escapeHtml(stop.title)}</div>`;
           const jumpBtn = document.createElement('button');
           jumpBtn.type = 'button';
           jumpBtn.className = 'map-popup__btn';
@@ -2683,6 +3052,8 @@ const STOPS = [
 
         if (!inOverview) {
           syncMapToStep(currentStopIndex, true);
+        } else {
+          updateStopsLayerForEra(-1);
         }
       });
 
@@ -2715,15 +3086,17 @@ const STOPS = [
 
   function updateRouteArc(fromIdx, toIdx) {
     if (!map || !mapReady || !map.getSource('active-route')) return;
-    if (fromIdx < 0 || fromIdx === toIdx) {
+    // Show chronological route arc only between adjacent stops so directory jumps never draw misleading lines
+    const effectiveFrom = Math.abs(toIdx - fromIdx) === 1 ? fromIdx : toIdx > 0 ? toIdx - 1 : -1;
+    if (effectiveFrom < 0 || effectiveFrom === toIdx) {
       setRouteVisibility(false);
       return;
     }
-    const fromStop = STOPS[fromIdx];
+    const fromStop = STOPS[effectiveFrom];
     const toStop = STOPS[toIdx];
     if (!fromStop || !toStop) return;
     const dist = stopDistanceKm(fromStop.coords, toStop.coords);
-    if (dist < 1) {
+    if (dist < 1.2) {
       setRouteVisibility(false);
       return;
     }
@@ -2733,6 +3106,12 @@ const STOPS = [
       properties: {},
       geometry: { type: 'LineString', coordinates: coords },
     });
+    const isDiplomaticLink =
+      fromStop.roleType === 'stratejik-yonetim' || toStop.roleType === 'stratejik-yonetim';
+    if (map.getLayer('active-route-line')) {
+      map.setPaintProperty('active-route-line', 'line-opacity', isDiplomaticLink ? 0.45 : 0.85);
+      map.setPaintProperty('active-route-line', 'line-dasharray', isDiplomaticLink ? [1.2, 2.2] : [2.4, 1.4]);
+    }
     setRouteVisibility(true);
   }
 
@@ -2744,6 +3123,7 @@ const STOPS = [
     if (activeMarker) activeMarker.getElement().classList.remove('is-visible');
     setRouteVisibility(false);
     if (!map || !mapReady) return;
+    updateStopsLayerForEra(-1);
     const cam = {
       center: [30.5, 39.2],
       zoom: 4.4,
@@ -2755,7 +3135,7 @@ const STOPS = [
     if (isReducedMotion()) {
       map.jumpTo(cam);
     } else {
-      map.flyTo({ ...cam, duration: 1300, curve: 1.25 });
+      map.flyTo({ ...cam, duration: 1200, curve: 1.2, essential: true });
     }
   }
 
@@ -2772,20 +3152,21 @@ const STOPS = [
 
     if (activeMarker) {
       activeMarker.setLngLat(target.coords);
+      updateActiveMarkerLabel(target);
       activeMarker.getElement().classList.add('is-visible');
     }
 
+    updateStopsLayerForEra(target.stageIndex);
     updateRouteArc(prevIdx, index);
 
     const prevStop = prevIdx >= 0 ? STOPS[prevIdx] : null;
-    const distKm = prevStop ? stopDistanceKm(prevStop.coords, target.coords) : 500;
-    const sameSpot = prevStop && distKm < 0.8;
+    const distKm = prevStop ? stopDistanceKm(prevStop.coords, target.coords) : 450;
 
     const cam = {
       center: target.coords,
       zoom: target.zoom,
-      pitch: Math.min(target.pitch, 50),
-      bearing: sameSpot ? map.getBearing() : target.bearing,
+      pitch: Math.min(target.pitch, 34),
+      bearing: 0,
       padding: getCameraPadding(),
     };
 
@@ -2794,12 +3175,21 @@ const STOPS = [
       map.jumpTo(cam);
       return;
     }
-    if (sameSpot) {
-      map.easeTo({ ...cam, duration: 650 });
+    // 4-tier distance-aware transitions: smooth glide within same city/front, cinematic arc for long moves
+    if (distKm < 0.6) {
+      map.easeTo({ ...cam, duration: 500, essential: true });
       return;
     }
-    const duration = distKm > 1400 ? 2200 : distKm > 350 ? 1750 : 1300;
-    map.flyTo({ ...cam, duration, curve: 1.32 });
+    if (distKm < 30) {
+      map.easeTo({ ...cam, duration: 850, essential: true });
+      return;
+    }
+    if (distKm < 400) {
+      map.flyTo({ ...cam, duration: 1250, curve: 1.15, essential: true });
+      return;
+    }
+    const duration = distKm > 1500 ? 1900 : 1600;
+    map.flyTo({ ...cam, duration, curve: 1.24, essential: true });
   }
 
   // 6. HUD & Active State Sync
@@ -2898,14 +3288,53 @@ const STOPS = [
       }
     }
 
-    jumpUnlockTimer = window.setTimeout(() => {
-      isProgrammaticJump = false;
-    }, useInstantScroll ? 160 : 680);
+    const unlockAfterSettle = () => {
+      let lastY = window.scrollY;
+      let stableFrames = 0;
+      const startedAt = performance.now();
+
+      const checkSettle = () => {
+        const nowY = window.scrollY;
+        const elapsed = performance.now() - startedAt;
+        if (Math.abs(nowY - lastY) < 1.5) {
+          stableFrames += 1;
+        } else {
+          stableFrames = 0;
+          lastY = nowY;
+        }
+        if (stableFrames >= 4 || elapsed > 1050) {
+          isProgrammaticJump = false;
+          jumpUnlockTimer = null;
+          return;
+        }
+        jumpUnlockTimer = window.requestAnimationFrame(checkSettle);
+      };
+
+      if (useInstantScroll) {
+        jumpUnlockTimer = window.setTimeout(() => {
+          isProgrammaticJump = false;
+          jumpUnlockTimer = null;
+        }, 160);
+      } else {
+        jumpUnlockTimer = window.requestAnimationFrame(checkSettle);
+      }
+    };
+
+    if (jumpUnlockTimer) {
+      window.clearTimeout(jumpUnlockTimer);
+      window.cancelAnimationFrame(jumpUnlockTimer);
+      jumpUnlockTimer = null;
+    }
+    unlockAfterSettle();
   }
 
   function scrollToHero(moveFocus = false) {
     isProgrammaticJump = true;
-    if (jumpUnlockTimer) clearTimeout(jumpUnlockTimer);
+    if (jumpUnlockTimer) {
+      window.clearTimeout(jumpUnlockTimer);
+      window.cancelAnimationFrame(jumpUnlockTimer);
+      jumpUnlockTimer = null;
+    }
     syncMapToOverview();
     window.scrollTo({
       top: 0,
@@ -2923,94 +3352,85 @@ const STOPS = [
     }
     jumpUnlockTimer = window.setTimeout(() => {
       isProgrammaticJump = false;
-    }, isReducedMotion() ? 120 : 650);
+      jumpUnlockTimer = null;
+    }, isReducedMotion() ? 120 : 750);
   }
 
-  // 8. Scroll Engine (GSAP ScrollTrigger + Native Fallback)
+  // 8. Live Viewport-Accurate Scroll Engine (immune to content-visibility: auto drift!)
   function initScrollEngine() {
-    if (!window.gsap || !window.ScrollTrigger) {
-      const io = new IntersectionObserver(
-        (entries) => {
-          if (isProgrammaticJump) return;
-          entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-              const idx = Number(entry.target.dataset.step);
-              if (!Number.isNaN(idx) && (idx !== currentStopIndex || inOverview)) {
-                activateStep(idx);
-              }
-            }
-          });
-        },
-        { rootMargin: '-45% 0px -45% 0px', threshold: 0 }
-      );
-      stepElements.forEach((el) => io.observe(el));
-      return;
-    }
-
-    gsap.registerPlugin(ScrollTrigger);
-    ScrollTrigger.config({ ignoreMobileResize: true });
-
-    if (scrollProgressEl) {
-      gsap.to(scrollProgressEl, {
-        scaleX: 1,
-        ease: 'none',
-        scrollTrigger: {
-          trigger: document.body,
-          start: 'top top',
-          end: 'bottom bottom',
-          scrub: 0.1,
-        },
-      });
-    }
-
     const heroEl = document.getElementById('hero');
-    if (heroEl) {
-      ScrollTrigger.create({
-        trigger: heroEl,
-        start: 'top center',
-        end: 'bottom 45%',
-        onEnter: () => {
-          if (!isProgrammaticJump) syncMapToOverview();
-        },
-        onEnterBack: () => {
-          if (!isProgrammaticJump) syncMapToOverview();
-        },
-      });
-    }
-
     const infoEl = document.getElementById('project-info');
-    if (infoEl) {
-      ScrollTrigger.create({
-        trigger: infoEl,
-        start: 'top 90%',
-        end: 'bottom bottom',
-        onEnter: () => document.body.classList.add('is-in-info'),
-        onLeaveBack: () => document.body.classList.remove('is-in-info'),
-      });
+    let scrollTickPending = false;
+
+    function updateProgressBar() {
+      if (!scrollProgressEl) return;
+      const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+      const ratio = Math.min(1, Math.max(0, window.scrollY / maxScroll));
+      scrollProgressEl.style.transform = `scaleX(${ratio.toFixed(4)})`;
     }
 
-    stepElements.forEach((el, index) => {
-      ScrollTrigger.create({
-        trigger: el,
-        start: 'top 52%',
-        end: 'bottom 48%',
-        onEnter: () => {
-          if (!isProgrammaticJump && (index !== currentStopIndex || inOverview)) {
-            activateStep(index);
-          }
-        },
-        onEnterBack: () => {
-          if (!isProgrammaticJump && (index !== currentStopIndex || inOverview)) {
-            activateStep(index);
-          }
-        },
-      });
-    });
+    function evaluateActiveStepFromViewport() {
+      scrollTickPending = false;
+      updateProgressBar();
 
-    if (document.fonts && document.fonts.ready) {
-      document.fonts.ready.then(() => ScrollTrigger.refresh());
+      const vh = window.innerHeight;
+      const vw = window.innerWidth;
+
+      if (infoEl) {
+        const infoRect = infoEl.getBoundingClientRect();
+        document.body.classList.toggle('is-in-info', infoRect.top < vh * 0.88);
+      }
+
+      if (isProgrammaticJump || isMapExplore) return;
+
+      if (heroEl) {
+        const heroRect = heroEl.getBoundingClientRect();
+        if (heroRect.bottom > vh * 0.52) {
+          if (!inOverview) syncMapToOverview();
+          return;
+        }
+      }
+
+      // Focal line: center of reading column on desktop, lower-middle below map band on mobile
+      const focalY = vw >= 1024 ? vh * 0.48 : vh * 0.58;
+      let bestIdx = -1;
+      let bestDist = Infinity;
+
+      for (let i = 0; i < stepElements.length; i++) {
+        const el = stepElements[i];
+        const rect = el.getBoundingClientRect();
+        // Skip elements far outside the viewport for fast O(1) effective scan
+        if (rect.bottom < -vh * 1.5 || rect.top > vh * 2.5) continue;
+
+        const card = el.querySelector('.story-card') || el;
+        const cRect = card.getBoundingClientRect();
+
+        if (cRect.top <= focalY && cRect.bottom >= focalY) {
+          bestIdx = i;
+          bestDist = 0;
+          break;
+        }
+        const dist = focalY < cRect.top ? cRect.top - focalY : focalY - cRect.bottom;
+        if (dist < bestDist) {
+          bestDist = dist;
+          bestIdx = i;
+        }
+      }
+
+      if (bestIdx >= 0 && (bestIdx !== currentStopIndex || inOverview)) {
+        activateStep(bestIdx);
+      }
     }
-    ScrollTrigger.refresh();
+
+    function scheduleEvaluation() {
+      if (scrollTickPending) return;
+      scrollTickPending = true;
+      window.requestAnimationFrame(evaluateActiveStepFromViewport);
+    }
+
+    window.addEventListener('scroll', scheduleEvaluation, { passive: true });
+    window.addEventListener('resize', scheduleEvaluation, { passive: true });
+    evaluateActiveStepFromViewport();
   }
 
   // 9. Atlas Directory Drawer (Single unified Search + 7-Era Filter)
@@ -3203,6 +3623,7 @@ const STOPS = [
       map.doubleClickZoom.enable();
       map.touchZoomRotate.enable();
       map.keyboard.enable();
+      updateStopsLayerForEra(-1);
       map.easeTo({ padding: getCameraPadding(), duration: isReducedMotion() ? 0 : 450 });
     } else {
       mapEl.setAttribute('aria-hidden', 'true');
@@ -3214,6 +3635,7 @@ const STOPS = [
       map.touchZoomRotate.disable();
       map.keyboard.disable();
       if (!inOverview) syncMapToStep(currentStopIndex, false);
+      else updateStopsLayerForEra(-1);
     }
   }
 
